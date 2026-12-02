@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#11365a">
+<meta name="description" content="Əli Kazımzadə · Coğrafiya. Bütün onlayn sınaqlar və onların YouTube videoizahları bir yerdə.">
+<title>Sınaqlar və videoizahlar | Əli Kazımzadə</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230764f5'/%3E%3Cpath d='M17 19l10-5 12 5 10-5v31l-10 5-12-5-10 5zM27 14v31M39 19v31' fill='none' stroke='white' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root{--blue:#0865ef;--blue-dark:#0055d7;--ink:#162239;--muted:#687a91;--line:#e5edf5;--bg:#f5f8fc;--navy:#11365a;--navy2:#245d8b;--green:#178361;--wa:#1faa59;--yt:#d93025;
+--serif:Georgia,'Times New Roman',serif;--sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+.wrap{max-width:920px;margin:0 auto;padding:0 24px}
+/* Başlıq */
+.hero{background:radial-gradient(ellipse at 90% 0%,#3a78b155 0,transparent 60%),linear-gradient(125deg,var(--navy),var(--navy2));color:#fff;padding:34px 0 76px}
+.brand{display:flex;align-items:center;gap:14px}
+.logo{width:52px;height:52px;border-radius:15px;background:var(--blue);display:grid;place-items:center;box-shadow:0 10px 26px #0865ef55;flex:none}
+.logo svg{width:30px;height:30px}
+.brand b{display:block;font-family:var(--serif);font-size:24px;font-weight:700;letter-spacing:-.2px}
+.brand span{display:block;font-size:11px;letter-spacing:4px;font-weight:700;opacity:.72;margin-top:3px}
+.hero h1{font-family:var(--serif);font-size:clamp(32px,5.4vw,50px);line-height:1.1;margin:38px 0 12px;letter-spacing:-.5px}
+.hero p{margin:0;color:#d6e6f5;font-size:17px;line-height:1.5;max-width:560px}
+.hero-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.pill{display:inline-flex;align-items:center;gap:9px;height:44px;padding:0 18px;border-radius:22px;font-weight:650;font-size:15px;text-decoration:none;border:1px solid #ffffff38;background:#ffffff14;color:#fff;transition:background .15s}
+.pill:hover{background:#ffffff26}
+.pill svg{width:20px;height:20px;flex:none}
+.pill.wa{background:var(--wa);border-color:var(--wa)}
+.pill.wa:hover{background:#18964d}
+/* İdarə paneli */
+.controls{margin-top:-44px;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 18px 50px #1d518914;padding:16px;display:grid;gap:12px}
+.search{position:relative}
+.search svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:20px;height:20px;color:#8aa0b8}
+.search input{width:100%;height:52px;border:1px solid #d7e3ef;border-radius:14px;padding:0 16px 0 48px;font-size:17px;outline:none;background:#fbfdff}
+.search input:focus{border-color:#2786ed;box-shadow:0 0 0 4px #2786ed16;background:#fff}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{height:40px;padding:0 16px;border-radius:20px;border:1px solid #d7e3ef;background:#fff;font-weight:650;font-size:14px;color:#3a5470}
+.tab[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.tab small{opacity:.6;font-weight:600;margin-left:4px}
+/* Siyahı */
+main{padding:10px 0 40px}
+.sec{margin-top:34px}
+.sec h2{font-family:var(--serif);font-size:24px;margin:0 0 4px}
+.sec .sub{color:var(--muted);font-size:14px;margin:0 0 14px}
+.list{display:grid;gap:10px}
+.item{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:box-shadow .2s,border-color .2s}
+.item.open{border-color:#c6daf0;box-shadow:0 14px 40px #1d518914}
+.head{display:flex;align-items:center;gap:15px;width:100%;padding:16px 18px;border:0;background:none;text-align:left}
+.num{flex:none;width:40px;height:40px;border-radius:50%;background:#edf4fd;color:var(--blue-dark);font-weight:750;font-size:15px;display:grid;place-items:center}
+.item.open .num{background:var(--blue);color:#fff}
+.ttl{flex:1;min-width:0}
+.ttl strong{display:block;font-family:var(--serif);font-size:19px;line-height:1.3;font-weight:700;color:#101c2d}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:6px;color:var(--muted);font-size:13.5px;align-items:center}
+.meta .vid{display:inline-flex;align-items:center;gap:5px;color:#a14b44;font-weight:600}
+.meta .vid.no{color:#8a98a8}
+.meta .vid svg{width:15px;height:15px}
+.new{background:#fff4d6;color:#8a5a00;font-weight:750;font-size:11px;letter-spacing:.6px;padding:3px 8px;border-radius:8px;text-transform:uppercase}
+.chev{flex:none;width:22px;height:22px;color:#8aa0b8;transition:transform .2s}
+.item.open .chev{transform:rotate(180deg)}
+.body{display:none;padding:0 18px 18px}
+.item.open .body{display:block}
+.panel{display:grid;grid-template-columns:1fr 1.35fr;gap:16px;align-items:stretch;border-top:1px solid var(--line);padding-top:16px}
+.go{display:flex;flex-direction:column;justify-content:center;gap:10px;padding:18px;border-radius:14px;background:#f4f8fe;border:1px solid #e1ebf7}
+.go .lbl{font-size:12px;letter-spacing:2px;font-weight:750;color:#567a99;text-transform:uppercase}
+.go p{margin:0;color:#3a5470;font-size:14.5px;line-height:1.45}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:50px;padding:0 20px;border-radius:14px;background:var(--blue);color:#fff;font-weight:700;font-size:16px;text-decoration:none;border:0;transition:background .15s}
+.btn:hover{background:var(--blue-dark)}
+.btn svg{width:19px;height:19px}
+.video{position:relative;border-radius:14px;overflow:hidden;background:#0d1b2a;aspect-ratio:16/9}
+.video button{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;background:#0d1b2a;display:block}
+.video img{width:100%;height:100%;object-fit:cover;display:block;opacity:.92}
+.video .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:70px;height:50px;border-radius:14px;background:var(--yt);display:grid;place-items:center;box-shadow:0 8px 24px #0006}
+.video .play svg{width:26px;height:26px}
+.video .cap{position:absolute;left:12px;bottom:10px;background:#000b;color:#fff;font-size:13px;font-weight:650;padding:5px 10px;border-radius:8px}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.yt-link{display:inline-flex;align-items:center;gap:6px;margin-top:8px;font-size:13.5px;color:#a14b44;font-weight:600;text-decoration:none}
+.yt-link:hover{text-decoration:underline}
+.soon{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:6px;aspect-ratio:16/9;border-radius:14px;background:repeating-linear-gradient(135deg,#f3f6fa 0 12px,#eef2f7 12px 24px);border:1px dashed #cbd8e6;color:#56708b;padding:18px}
+.soon strong{font-family:var(--serif);font-size:18px;color:#24425f}
+.soon span{font-size:14px}
+.empty{display:none;text-align:center;color:var(--muted);padding:40px 10px}
+footer{border-top:1px solid var(--line);background:#fff;padding:26px 0 34px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+footer b{color:var(--ink);font-family:var(--serif);font-size:16px}
+footer a{text-decoration:none;font-weight:600;color:#3a5470}
+footer a:hover{color:var(--blue)}
+@media(max-width:700px){
+ .wrap{padding:0 16px}
+ .hero{padding:26px 0 70px}
+ .hero h1{margin-top:28px}
+ .hero p{font-size:15.5px}
+ .pill{height:42px;padding:0 15px;font-size:14px}
+ .panel{grid-template-columns:1fr}
+ .head{padding:14px 14px;gap:12px}
+ .body{padding:0 14px 14px}
+ .num{width:36px;height:36px;font-size:14px}
+ .ttl strong{font-size:17px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="wrap">
+  <div class="brand">
+   <div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg></div>
+   <div><b>Əli Kazımzadə</b><span>COĞRAFİYA</span></div>
+  </div>
+  <h1>Sınaqlar və videoizahlar</h1>
+  <p id="lead">Bütün onlayn sınaqlar bir yerdə. Mövzunun üstünə basın — sınaq və onun videoizahı açılacaq.</p>
+  <div class="hero-links">
+   <a class="pill wa" href="https://whatsapp.com/channel/0029VbEABXaFHWq8wHJStK2j" target="_blank" rel="noopener"><svg viewBox="0 0 32 32"><path fill="#fff" d="M16 3.2A12.7 12.7 0 0 0 5.1 22.4L3.4 28.6l6.4-1.7A12.7 12.7 0 1 0 16 3.2zm0 23.2c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.8 1 1-3.7-.3-.4A10.5 10.5 0 1 1 16 26.4zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.6 8.6 0 0 1-4.3-3.7c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.8 1.2 3.2 1.4 3.5c.2.2 2.4 3.7 5.8 5.1 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg>WhatsApp kanalı</a>
+   <a class="pill" href="https://www.youtube.com/@alikhazimzadeh" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path fill="#ff4e45" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8z"/><path fill="#fff" d="M9.7 15.1V8.9l5.8 3.1z"/></svg>YouTube kanalı</a>
+   <a class="pill" href="https://www.instagram.com/alikazimzade_geo/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff" stroke="none"/></svg>@alikazimzade_geo</a>
+  </div>
+ </div>
+</header>
+
+<div class="wrap">
+ <div class="controls">
+  <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="Mövzu axtar: məsələn, iqlim, litosfer, miqyas…" autocomplete="off" aria-label="Mövzu axtar"></label>
+  <div class="tabs" role="group" aria-label="Sınaq növü">
+   <button class="tab" data-f="all" aria-pressed="true">Hamısı<small id="c-all"></small></button>
+   <button class="tab" data-f="m" aria-pressed="false">Mövzu sınaqları<small id="c-m"></small></button>
+   <button class="tab" data-f="u" aria-pressed="false">Bölmə, qarışıq və aylıq<small id="c-u"></small></button>
+  </div>
+ </div>
+</div>
+
+<main class="wrap">
+ <section class="sec" id="sec-m">
+  <h2>Mövzu sınaqları</h2>
+  <p class="sub">Proqram ardıcıllığı ilə — bir mövzu, bir sınaq.</p>
+  <div class="list" id="list-m"></div>
+ </section>
+ <section class="sec" id="sec-u">
+  <h2>Bölmə, qarışıq və aylıq sınaqlar</h2>
+  <p class="sub">Bir neçə mövzunu əhatə edən DİM formatlı sınaqlar.</p>
+  <div class="list" id="list-u"></div>
+ </section>
+ <p class="empty" id="empty">Bu sözlə mövzu tapılmadı.</p>
+</main>
+
+<footer>
+ <div class="wrap">
+  <b>Əli Kazımzadə | Coğrafiya</b>
+  <span><a href="https://whatsapp.com/channel/0029VbEABXaFHWq8wHJStK2j" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://www.youtube.com/@alikhazimzadeh" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.instagram.com/alikazimzade_geo/" target="_blank" rel="noopener">Instagram</a></span>
+ </div>
+</footer>
+
+<!-- Yeni sınaq əlavə etmək üçün yalnız bu siyahıya bir sətir əlavə edin (README.txt-ə baxın). -->
+<script id="tests" type="application/json">{
+ "mövzu": [
+  {
+   "slug": "miqyas",
+   "t": "Miqyas",
+   "n": 10,
+   "d": "20.10.2026",
+   "u": "https://miqyas10.alikazimzade.com/",
+   "v": "Y-5X2cofxDk"
+  },
+  {
+   "slug": "horizontallar",
+   "t": "Horizontallar",
+   "n": 10,
+   "d": "21.10.2026",
+   "u": "https://horizontal10.alikazimzade.com/",
+   "v": "-79N0gdAiLA"
+  },
+  {
+   "slug": "koordinat",
+   "t": "Coğrafi ünvanlar. Koordinat məsələləri",
+   "n": 10,
+   "d": "22.10.2026",
+   "u": "https://koordinat10.alikazimzade.com/",
+   "v": "ZVx6gk0t7MY"
+  },
+  {
+   "slug": "yerin-planetar-inkisafi",
+   "t": "Yerin planetar və geoloji inkişafı",
+   "n": 10,
+   "d": "23.10.2026",
+   "u": "https://yerinplanetarvegeoloji10.alikazimzade.com/",
+   "v": "8IGzVeV-ezo"
+  },
+  {
+   "slug": "yerin-gunes-etrafinda-hereketi",
+   "t": "Yerin Günəş ətrafında hərəkəti. Günəşin düşmə bucağı",
+   "n": 10,
+   "d": "24.10.2026",
+   "u": "https://yeringunesetrafindahereketi10.alikazimzade.com/",
+   "v": "BpIBthJZz9k"
+  },
+  {
+   "slug": "yerin-daxili-qurulusu",
+   "t": "Yerin daxili quruluşu. Süxurlar və faydalı qazıntılar",
+   "n": 10,
+   "d": "25.10.2026",
+   "u": "https://yerindaxiliqurulusufaydaliqazinti10.alikazimzade.com/",
+   "v": "r3hEpkQj1I0"
+  },
+  {
+   "slug": "litosfer-tavalari",
+   "t": "Litosfer tavaları və onların hərəkətinin nəticələri",
+   "n": 10,
+   "d": "26.10.2026",
+   "u": "https://litosfertava10.alikazimzade.com/",
+   "v": "tUa3iNh1s-U"
+  },
+  {
+   "slug": "geosinklinal-platforma",
+   "t": "Geosinklinal və platforma",
+   "n": 10,
+   "d": "28.10.2026",
+   "u": "https://geosinklinalplatforma10.alikazimzade.com/",
+   "v": "E5XBlitOI1w"
+  },
+  {
+   "slug": "daglar-vulkanlar",
+   "t": "Dağlar və vulkanlar",
+   "n": 10,
+   "d": "02.11.2026",
+   "u": "https://vulkandag10.alikazimzade.com/",
+   "v": "p-oO5_5-Kz8"
+  },
+  {
+   "slug": "avropa-asiya-relyefi",
+   "t": "Avropa və Asiyanın relyefi",
+   "n": 20,
+   "d": "11.11.2026",
+   "u": "https://avropaasiya10.alikazimzade.com/",
+   "v": "xFsIEiT09BY"
+  },
+  {
+   "slug": "amerika-avstraliya-relyefi",
+   "t": "Amerika və Avstraliyanın relyefi",
+   "n": 20,
+   "d": "13.11.2026",
+   "u": "https://amerikaavstraliya10.alikazimzade.com/",
+   "v": "gbQqBLlsCsQ"
+  },
+  {
+   "slug": "azerbaycan-endogen-ekzogen",
+   "t": "Azərbaycanın endogen və ekzogen relyef formaları",
+   "n": 20,
+   "d": "16.11.2026",
+   "u": "https://azeendogenveekzogen.alikazimzade.com/",
+   "v": "8_Vgn3ZG4IM"
+  },
+  {
+   "slug": "azerbaycan-tektonik",
+   "t": "Azərbaycanın tektonik zonaları, geoloji quruluşu və faydalı qazıntıları",
+   "n": 20,
+   "d": "18.11.2026",
+   "u": "https://aztektonik20.alikazimzade.com/",
+   "v": "VzAmSgsmM7c"
+  },
+  {
+   "slug": "dunyanin-iqlim-qursaqlari",
+   "t": "Dünyanın iqlim qurşaqları",
+   "n": 20,
+   "d": "30.11.2026",
+   "u": "https://dunyaiqlim20.alikazimzade.com/",
+   "v": "AjwUedjn-7w"
+  },
+  {
+   "slug": "dunyanin-iqlim-qursaqlari-2",
+   "t": "Dünyanın iqlim qurşaqları (2-ci hissə)",
+   "n": 20,
+   "d": "02.12.2026",
+   "u": "https://iqlim2hisse20.alikazimzade.com/",
+   "v": ""
+  }
+ ],
+ "ümumi": [
+  {
+   "slug": "litosfere-qeder",
+   "t": "Litosferə qədər olan mövzular",
+   "n": 30,
+   "x": "situasiyalı",
+   "d": "04.11.2026",
+   "u": "https://litosfereqedersinaq10.alikazimzade.com/",
+   "v": "nGOBTp4E_8Y"
+  },
+  {
+   "slug": "litosfer-bolmesi",
+   "t": "Litosfer bölməsi (Azərbaycan istisna)",
+   "n": 30,
+   "x": "situasiyalı",
+   "d": "06.11.2026",
+   "u": "https://litosfer10.alikazimzade.com/",
+   "v": "SGXINJxk5ys"
+  },
+  {
+   "slug": "qarisiq-kartoqrafiya-kainat-litosfer",
+   "t": "Qarışıq sınaq: Kartoqrafiya, Kainat, Litosfer",
+   "n": 20,
+   "d": "09.11.2026",
+   "u": "https://qarisiqlitodaxil1.alikazimzade.com/",
+   "v": "ls9IxryZyNE"
+  },
+  {
+   "slug": "atmosfer-bolmesi",
+   "t": "Atmosfer bölməsi (iqlimə qədər)",
+   "n": 20,
+   "d": "20.11.2026",
+   "u": "https://atmosfer20.alikazimzade.com/",
+   "v": "-GZMENt-lp0"
+  },
+  {
+   "slug": "x-sinif-ayliq",
+   "t": "X siniflər üçün aylıq imtahan",
+   "n": 30,
+   "d": "23.11.2026",
+   "u": "https://xsinifayliq30.alikazimzade.com/",
+   "v": "i1Y8nvoh-LY"
+  },
+  {
+   "slug": "xi-sinif-ayliq",
+   "t": "XI sinif aylıq sınaq",
+   "n": 30,
+   "d": "25.11.2026",
+   "u": "https://xisinifayliq30.alikazimzade.com/",
+   "v": "wvDX4G4IZzM"
+  },
+  {
+   "slug": "qarisiq-kartoqrafiya-atmosfer",
+   "t": "Qarışıq sınaq (Kartoqrafiya – Atmosfer)",
+   "n": 20,
+   "d": "27.11.2026",
+   "u": "https://qarisiq20.alikazimzade.com/",
+   "v": "nTbLCJjuxH4"
+  }
+ ]
+}</script>
+<script>
+(function(){
+ var DATA=JSON.parse(document.getElementById('tests').textContent);
+ var ICON_GO='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+ var ICON_PLAY='<svg viewBox="0 0 24 24"><path fill="#fff" d="M8 5v14l11-7z"/></svg>';
+ var ICON_YT='<svg viewBox="0 0 24 24"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z"/></svg>';
+ var CHEV='<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>';
+ function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+ function norm(s){return String(s).toLocaleLowerCase('az').replace(/ə/g,'e').replace(/ı/g,'i').replace(/ö/g,'o').replace(/ü/g,'u').replace(/ş/g,'s').replace(/ç/g,'c').replace(/ğ/g,'g').replace(/i̇/g,'i')}
+ function parseD(d){var p=d.split('.');return new Date(+p[2],+p[1]-1,+p[0])}
+ var now=new Date();
+ function isNew(d){var diff=(now-parseD(d))/864e5;return diff>=0&&diff<7}
+ var groups={m:DATA['mövzu'],u:DATA['ümumi']};
+ var items=[];
+ Object.keys(groups).forEach(function(g){
+  var list=document.getElementById('list-'+g);
+  groups[g].forEach(function(t,i){
+   var el=document.createElement('article');
+   el.className='item';el.id=t.slug;el.dataset.g=g;el.dataset.s=norm(t.t);
+   var vid=t.v?'<span class="vid">'+ICON_YT+'Videoizah var</span>':'<span class="vid no">Videoizah tezliklə</span>';
+   el.innerHTML='<button class="head" aria-expanded="false" aria-controls="b-'+t.slug+'"><span class="num">'+(i+1)+'</span><span class="ttl"><strong>'+esc(t.t)+'</strong><span class="meta"><span>'+t.n+' sual'+(t.x?' · '+esc(t.x):'')+'</span><span>'+esc(t.d)+'</span>'+vid+(isNew(t.d)?'<span class="new">Yeni</span>':'')+'</span></span>'+CHEV+'</button><div class="body" id="b-'+t.slug+'"></div>';
+   el.querySelector('.head').addEventListener('click',function(){toggle(el,t)});
+   list.appendChild(el);items.push({el:el,t:t});
+  });
+  document.getElementById('c-'+g).textContent=groups[g].length;
+ });
+ document.getElementById('c-all').textContent=items.length;
+ function panel(t){
+  var go='<div class="go"><span class="lbl">Sınaq</span><p>'+t.n+' suallıq onlayn sınaq'+(t.x?' ('+esc(t.x)+')':'')+'. Nəticəni sınağın sonunda görəcəksiniz.</p><a class="btn" href="'+esc(t.u)+'" target="_blank" rel="noopener">Sınağa başla'+ICON_GO+'</a></div>';
+  var v;
+  if(t.v){
+   v='<div><div class="video"><button type="button" aria-label="Videoizahı oynat: '+esc(t.t)+'"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/'+t.v+'/hqdefault.jpg"><span class="play">'+ICON_PLAY+'</span><span class="cap">Videoizah</span></button></div><a class="yt-link" href="https://www.youtube.com/watch?v='+t.v+'" target="_blank" rel="noopener">'+'YouTube-da aç</a></div>';
+  } else {
+   v='<div class="soon"><strong>Videoizah hazırlanır</strong><span>Sualların izahı WhatsApp kanalımızda paylaşılacaq.</span></div>';
+  }
+  return '<div class="panel">'+go+v+'</div>';
+ }
+ function closeAll(except){items.forEach(function(o){if(o.el!==except&&o.el.classList.contains('open')){o.el.classList.remove('open');o.el.querySelector('.head').setAttribute('aria-expanded','false');o.el.querySelector('.body').innerHTML='';}})}
+ function toggle(el,t,noScroll){
+  var open=!el.classList.contains('open');
+  closeAll(el);
+  var body=el.querySelector('.body');
+  if(open){
+   body.innerHTML=panel(t);
+   var b=body.querySelector('.video button');
+   if(b) b.addEventListener('click',function(){
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+t.v+'?autoplay=1&rel=0';
+    f.title=t.t+' — videoizah';
+    f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    f.referrerPolicy='strict-origin-when-cross-origin';
+    f.allowFullscreen=true;
+    b.parentNode.replaceChild(f,b);
+   });
+   el.classList.add('open');el.querySelector('.head').setAttribute('aria-expanded','true');
+   try{history.replaceState(null,'','#'+t.slug)}catch(e){}
+   if(!noScroll){var r=el.getBoundingClientRect();if(r.top<0||r.top>innerHeight*.55)el.scrollIntoView({behavior:'smooth',block:'start'})}
+  } else {
+   el.classList.remove('open');el.querySelector('.head').setAttribute('aria-expanded','false');body.innerHTML='';
+   try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}
+  }
+ }
+ var f='all';
+ function apply(){
+  var q=norm(document.getElementById('q').value.trim());
+  var shown={m:0,u:0};
+  items.forEach(function(o){var ok=(f==='all'||o.el.dataset.g===f)&&(!q||o.el.dataset.s.indexOf(q)>=0);o.el.style.display=ok?'':'none';if(ok)shown[o.el.dataset.g]++});
+  document.getElementById('sec-m').style.display=shown.m?'':'none';
+  document.getElementById('sec-u').style.display=shown.u?'':'none';
+  document.getElementById('empty').style.display=(shown.m+shown.u)?'none':'block';
+ }
+ document.getElementById('q').addEventListener('input',apply);
+ document.querySelectorAll('.tab').forEach(function(b){b.addEventListener('click',function(){f=b.dataset.f;document.querySelectorAll('.tab').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});apply()})});
+ var h=decodeURIComponent(location.hash.slice(1));
+ if(h){var o=items.filter(function(x){return x.t.slug===h})[0];if(o){toggle(o.el,o.t,true);setTimeout(function(){o.el.scrollIntoView({block:'start'})},50)}}
+})();
+</script>
+</body>
+</html>
