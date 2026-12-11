@@ -20,3 +20,6 @@ Nümunə:
   v    — YouTube videosunun ID-si (youtube.com/watch?v=... hissəsindən sonrakı 11 simvol). Video hələ yoxdursa "" yazın — «Videoizah hazırlanır» görünəcək.
 
 Hər sınağın birbaşa linki: sinaqlar.alikazimzade.com/#slug (məsələn, #dunyanin-iqlim-qursaqlari).
+
+BÖLMƏLƏR
+Səhifədəki bölmələr (Kartoqrafiya, Kainat və Yer, Litosfer, Atmosfer və iqlim, Azərbaycan, Bölmə və qarışıq) sınağın adından avtomatik təyin olunur. "ümumi" siyahısındakı sınaqlar «Bölmə və qarışıq» bölməsinə düşür. Ayrıca heç nə yazmaq lazım deyil.

@@ -3,146 +3,283 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#11365a">
+<meta name="theme-color" content="#0b1630">
 <meta name="description" content="Əli Kazımzadə · Coğrafiya. Bütün onlayn sınaqlar və onların YouTube videoizahları bir yerdə.">
 <title>Sınaqlar və videoizahlar | Əli Kazımzadə</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230764f5'/%3E%3Cpath d='M17 19l10-5 12 5 10-5v31l-10 5-12-5-10 5zM27 14v31M39 19v31' fill='none' stroke='white' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%232458e0'/%3E%3Cpath d='M17 19l10-5 12 5 10-5v31l-10 5-12-5-10 5zM27 14v31M39 19v31' fill='none' stroke='white' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--blue:#0865ef;--blue-dark:#0055d7;--ink:#162239;--muted:#687a91;--line:#e5edf5;--bg:#f5f8fc;--navy:#11365a;--navy2:#245d8b;--green:#178361;--wa:#1faa59;--yt:#d93025;
---serif:Georgia,'Times New Roman',serif;--sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+:root{--navy:#0b1630;--navy2:#132a5c;--blue:#2458e0;--blue2:#3a70f5;--sky:#a9c8ff;--yellow:#ffd23f;--ink:#0f1b33;--muted:#5f6f8a;--line:#e2e9f4;--bg:#f2f6fc;--wa:#25d366;--yt:#ff3b30;
+--font:'Montserrat',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);-webkit-font-smoothing:antialiased}
 a{color:inherit}
 button,input{font:inherit;color:inherit}
-.wrap{max-width:920px;margin:0 auto;padding:0 24px}
-/* Başlıq */
-.hero{background:radial-gradient(ellipse at 90% 0%,#3a78b155 0,transparent 60%),linear-gradient(125deg,var(--navy),var(--navy2));color:#fff;padding:34px 0 76px}
-.brand{display:flex;align-items:center;gap:14px}
-.logo{width:52px;height:52px;border-radius:15px;background:var(--blue);display:grid;place-items:center;box-shadow:0 10px 26px #0865ef55;flex:none}
-.logo svg{width:30px;height:30px}
-.brand b{display:block;font-family:var(--serif);font-size:24px;font-weight:700;letter-spacing:-.2px}
-.brand span{display:block;font-size:11px;letter-spacing:4px;font-weight:700;opacity:.72;margin-top:3px}
-.hero h1{font-family:var(--serif);font-size:clamp(32px,5.4vw,50px);line-height:1.1;margin:38px 0 12px;letter-spacing:-.5px}
-.hero p{margin:0;color:#d6e6f5;font-size:17px;line-height:1.5;max-width:560px}
-.hero-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.pill{display:inline-flex;align-items:center;gap:9px;height:44px;padding:0 18px;border-radius:22px;font-weight:650;font-size:15px;text-decoration:none;border:1px solid #ffffff38;background:#ffffff14;color:#fff;transition:background .15s}
-.pill:hover{background:#ffffff26}
-.pill svg{width:20px;height:20px;flex:none}
-.pill.wa{background:var(--wa);border-color:var(--wa)}
-.pill.wa:hover{background:#18964d}
-/* İdarə paneli */
-.controls{margin-top:-44px;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 18px 50px #1d518914;padding:16px;display:grid;gap:12px}
-.search{position:relative}
-.search svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:20px;height:20px;color:#8aa0b8}
-.search input{width:100%;height:52px;border:1px solid #d7e3ef;border-radius:14px;padding:0 16px 0 48px;font-size:17px;outline:none;background:#fbfdff}
-.search input:focus{border-color:#2786ed;box-shadow:0 0 0 4px #2786ed16;background:#fff}
-.tabs{display:flex;gap:8px;flex-wrap:wrap}
-.tab{height:40px;padding:0 16px;border-radius:20px;border:1px solid #d7e3ef;background:#fff;font-weight:650;font-size:14px;color:#3a5470}
-.tab[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
-.tab small{opacity:.6;font-weight:600;margin-left:4px}
-/* Siyahı */
-main{padding:10px 0 40px}
-.sec{margin-top:34px}
-.sec h2{font-family:var(--serif);font-size:24px;margin:0 0 4px}
-.sec .sub{color:var(--muted);font-size:14px;margin:0 0 14px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ===== Başlıq ===== */
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(ellipse at 78% 30%,#1d3f8a 0,transparent 55%),linear-gradient(160deg,#0b1630 0%,#0e2149 60%,#0b1630 100%);padding:28px 0 64px}
+.topo{position:absolute;inset:-40px -60px auto -60px;width:calc(100% + 120px);height:760px;fill:none;stroke:#7fa6ff;stroke-width:1.2;opacity:.13;animation:drift 60s linear infinite alternate;pointer-events:none}
+.topo path:nth-child(3n){stroke-dasharray:6 10;animation:dash 30s linear infinite}
+@keyframes drift{to{transform:translate(-40px,18px)}}
+@keyframes dash{to{stroke-dashoffset:-320}}
+#globe{position:absolute;right:max(-40px,calc(50% - 600px));top:18px;width:460px;height:460px;pointer-events:none}
+.hero .wrap{position:relative;z-index:2}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:13px;text-decoration:none}
+.logo{width:50px;height:50px;border-radius:15px;background:linear-gradient(180deg,var(--blue2),#1f4fd6);display:grid;place-items:center;box-shadow:0 10px 24px #1f4fd666;flex:none}
+.logo svg{width:28px;height:28px}
+.brand b{display:block;font-weight:800;font-size:20px;letter-spacing:-.4px}
+.brand span{display:block;font-weight:600;font-size:13px;color:var(--sky)}
+.soc{display:flex;gap:8px}
+.soc a{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:#ffffff14;border:1px solid #ffffff26;transition:transform .2s,background .2s}
+.soc a:hover{background:#ffffff26;transform:translateY(-2px)}
+.soc svg{width:20px;height:20px}
+.soc a.wa{background:var(--wa);border-color:var(--wa)}
+.kicker{margin:46px 0 0;font-weight:800;font-size:13px;letter-spacing:3px;color:var(--sky)}
+.hero h1{font-weight:900;font-size:clamp(34px,5.6vw,58px);line-height:1.04;letter-spacing:-1.5px;margin:12px 0 0;max-width:620px}
+.hero h1 em{font-style:normal;color:var(--yellow)}
+.lead{margin:16px 0 0;font-size:17px;line-height:1.5;color:#d3e1ff;max-width:520px;font-weight:500}
+.search{display:block;position:relative;margin-top:26px;max-width:600px}
+.search svg{position:absolute;left:18px;top:50%;transform:translateY(-50%);width:22px;height:22px;color:#7d8fae}
+.search input{width:100%;height:60px;border:0;border-radius:18px;padding:0 52px 0 52px;font-size:17px;font-weight:600;outline:none;background:#fff;color:var(--ink);box-shadow:0 18px 40px #00000040}
+.search input::placeholder{color:#8a99b3;font-weight:500}
+.search input:focus{box-shadow:0 0 0 4px #3a70f566,0 18px 40px #00000040}
+.search .clear{position:absolute;right:10px;top:50%;transform:translateY(-50%);width:40px;height:40px;border:0;border-radius:12px;background:#eef3fb;color:#51627e;display:none;place-items:center;cursor:pointer}
+.search .clear svg{position:static;transform:none;width:18px;height:18px}
+.search.has .clear{display:grid}
+.stats{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:20px;font-size:14px;color:#c3d4f5;font-weight:600}
+.stats b{color:#fff;font-weight:900;font-size:20px;margin-right:6px}
+
+/* ===== Bölmələr ===== */
+.cats{margin-top:-34px;position:relative;z-index:3}
+.cgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.cat{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:16px 14px 14px;border-radius:20px;background:#fff;border:1.5px solid var(--line);box-shadow:0 12px 30px #1d4f9914;cursor:pointer;text-align:left;transition:transform .2s,box-shadow .2s,border-color .2s}
+.cat:hover{transform:translateY(-3px);box-shadow:0 18px 36px #1d4f9922}
+.cat[aria-pressed=true]{border-color:var(--blue);box-shadow:0 0 0 3px #2458e026,0 18px 36px #1d4f9922}
+.cat .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--c1,#eaf1ff)}
+.cat .ic svg{width:30px;height:30px;overflow:visible}
+.cat b{font-weight:800;font-size:15px;line-height:1.2;letter-spacing:-.2px}
+.cat small{font-weight:600;font-size:12.5px;color:var(--muted)}
+.cat .n{position:absolute;right:12px;top:12px;min-width:28px;height:24px;padding:0 8px;border-radius:12px;background:#f0f4fb;color:#3c5170;font-weight:800;font-size:12.5px;display:grid;place-items:center}
+.cat[aria-pressed=true] .n{background:var(--blue);color:#fff}
+/* ikon animasiyaları */
+.a-route{stroke-dasharray:3 3;animation:dash2 2.4s linear infinite}
+@keyframes dash2{to{stroke-dashoffset:-12}}
+.a-orbit{transform-origin:12px 12px;animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.a-cloud{animation:float 4s ease-in-out infinite alternate}
+@keyframes float{to{transform:translateX(2.5px)}}
+.a-sun{transform-origin:9px 9px;animation:spin 14s linear infinite}
+.a-bob{animation:bob 2.2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-1.6px)}}
+.a-smoke{animation:smoke 3s ease-out infinite;transform-origin:15px 6px}
+@keyframes smoke{0%{opacity:0;transform:translateY(2px) scale(.6)}40%{opacity:.9}100%{opacity:0;transform:translateY(-4px) scale(1.3)}}
+.a-l1{animation:lay 3s ease-in-out infinite}
+.a-l3{animation:lay 3s ease-in-out infinite reverse}
+@keyframes lay{50%{transform:translateY(-1.2px)}}
+
+/* ===== Ən yeni ===== */
+h2.h{font-weight:900;font-size:24px;letter-spacing:-.6px;margin:0}
+.shead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:38px 0 14px}
+.shead span{color:var(--muted);font-weight:600;font-size:14px}
+.lrow{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.lc{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:12px;padding:18px;border-radius:20px;background:linear-gradient(150deg,#13285a,#0b1630);color:#fff;text-decoration:none;cursor:pointer;border:0;text-align:left;min-height:150px;transition:transform .2s,box-shadow .2s}
+.lc:hover{transform:translateY(-3px);box-shadow:0 18px 36px #0b163040}
+.lc::after{content:"";position:absolute;right:-40px;bottom:-60px;width:170px;height:170px;border-radius:50%;border:1px solid #ffffff1f;box-shadow:0 0 0 18px #ffffff08,0 0 0 40px #ffffff06}
+.lc .tag{align-self:flex-start;background:var(--yellow);color:#1b1b1b;font-weight:900;font-size:11px;letter-spacing:1px;padding:4px 9px;border-radius:8px}
+.lc b{font-weight:800;font-size:17px;line-height:1.25;letter-spacing:-.3px;position:relative;z-index:1}
+.lc small{margin-top:auto;color:var(--sky);font-weight:600;font-size:13px;position:relative;z-index:1}
+
+/* ===== Siyahı ===== */
+main{padding:6px 0 60px}
+.bar{position:sticky;top:0;z-index:20;margin:34px -24px 0;padding:10px 24px;background:#f2f6fcf0;backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);display:flex;align-items:center;gap:10px;border-bottom:1px solid transparent}
+.bar.stuck{border-bottom-color:var(--line)}
+.bar .info{flex:1;min-width:0;font-weight:700;font-size:14.5px;color:#34486a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .info b{color:var(--ink)}
+.bar .pill{display:inline-grid;place-items:center;min-width:28px;height:24px;padding:0 8px;margin-left:4px;border-radius:12px;background:var(--blue);color:#fff;font-weight:800;font-size:12.5px;vertical-align:1px}
+.nw{white-space:nowrap}
+.bar button{height:38px;padding:0 14px;border-radius:12px;border:1px solid #d5e0ef;background:#fff;font-weight:700;font-size:13.5px;color:#34486a;cursor:pointer}
+.bar .up{display:none}
+.grp{margin-top:26px}
+.grp-h{display:flex;align-items:center;gap:12px;margin:0 0 12px}
+.grp-h .ic{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--c1,#eaf1ff);flex:none}
+.grp-h .ic svg{width:24px;height:24px;overflow:visible}
+.grp-h h3{margin:0;font-weight:800;font-size:19px;letter-spacing:-.4px}
+.grp-h span{color:var(--muted);font-weight:600;font-size:13.5px}
 .list{display:grid;gap:10px}
-.item{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:box-shadow .2s,border-color .2s}
-.item.open{border-color:#c6daf0;box-shadow:0 14px 40px #1d518914}
-.head{display:flex;align-items:center;gap:15px;width:100%;padding:16px 18px;border:0;background:none;text-align:left}
-.num{flex:none;width:40px;height:40px;border-radius:50%;background:#edf4fd;color:var(--blue-dark);font-weight:750;font-size:15px;display:grid;place-items:center}
+.item{background:#fff;border:1.5px solid var(--line);border-radius:18px;overflow:hidden;transition:box-shadow .2s,border-color .2s}
+.item:hover{border-color:#cddbf0}
+.item.open{border-color:#b9cff0;box-shadow:0 16px 40px #1d4f991c}
+.head{display:flex;align-items:center;gap:14px;width:100%;padding:15px 16px;border:0;background:none;text-align:left;cursor:pointer}
+.num{flex:none;width:40px;height:40px;border-radius:12px;background:var(--c1,#eef3fd);color:var(--c2,#1f4fd6);font-weight:800;font-size:15px;display:grid;place-items:center}
 .item.open .num{background:var(--blue);color:#fff}
 .ttl{flex:1;min-width:0}
-.ttl strong{display:block;font-family:var(--serif);font-size:19px;line-height:1.3;font-weight:700;color:#101c2d}
-.meta{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:6px;color:var(--muted);font-size:13.5px;align-items:center}
-.meta .vid{display:inline-flex;align-items:center;gap:5px;color:#a14b44;font-weight:600}
-.meta .vid.no{color:#8a98a8}
-.meta .vid svg{width:15px;height:15px}
-.new{background:#fff4d6;color:#8a5a00;font-weight:750;font-size:11px;letter-spacing:.6px;padding:3px 8px;border-radius:8px;text-transform:uppercase}
-.chev{flex:none;width:22px;height:22px;color:#8aa0b8;transition:transform .2s}
+.ttl strong{display:block;font-weight:800;font-size:16.5px;line-height:1.3;letter-spacing:-.3px;color:#0f1b33}
+.ttl mark{background:#ffe98a;color:inherit;border-radius:4px;padding:0 2px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:6px;color:var(--muted);font-size:13px;font-weight:600;align-items:center}
+.vid{display:inline-flex;align-items:center;gap:5px;color:#c4352b}
+.vid.no{color:#8a98ad}
+.vid svg{width:15px;height:15px}
+.new{background:var(--yellow);color:#1b1b1b;font-weight:900;font-size:10.5px;letter-spacing:.8px;padding:3px 8px;border-radius:7px;text-transform:uppercase}
+.az{background:#e7f7ef;color:#11784e;font-weight:800;font-size:10.5px;letter-spacing:.6px;padding:3px 8px;border-radius:7px;text-transform:uppercase}
+.chev{flex:none;width:22px;height:22px;color:#8aa0b8;transition:transform .25s}
 .item.open .chev{transform:rotate(180deg)}
-.body{display:none;padding:0 18px 18px}
-.item.open .body{display:block}
-.panel{display:grid;grid-template-columns:1fr 1.35fr;gap:16px;align-items:stretch;border-top:1px solid var(--line);padding-top:16px}
-.go{display:flex;flex-direction:column;justify-content:center;gap:10px;padding:18px;border-radius:14px;background:#f4f8fe;border:1px solid #e1ebf7}
-.go .lbl{font-size:12px;letter-spacing:2px;font-weight:750;color:#567a99;text-transform:uppercase}
-.go p{margin:0;color:#3a5470;font-size:14.5px;line-height:1.45}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:50px;padding:0 20px;border-radius:14px;background:var(--blue);color:#fff;font-weight:700;font-size:16px;text-decoration:none;border:0;transition:background .15s}
-.btn:hover{background:var(--blue-dark)}
+.body{display:none;padding:0 16px 16px}
+.item.open .body{display:block;animation:open .25s ease}
+@keyframes open{from{opacity:0;transform:translateY(-4px)}}
+.panel{display:grid;grid-template-columns:1fr 1.35fr;gap:14px;align-items:stretch;border-top:1px solid var(--line);padding-top:14px}
+.go{display:flex;flex-direction:column;justify-content:center;gap:10px;padding:18px;border-radius:16px;background:linear-gradient(160deg,#f3f7ff,#eaf1ff);border:1px solid #dbe6f8}
+.go .lbl{font-size:11.5px;letter-spacing:2px;font-weight:800;color:#4d6c99;text-transform:uppercase}
+.go p{margin:0;color:#34486a;font-size:14.5px;line-height:1.45;font-weight:500}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:50px;padding:0 20px;border-radius:14px;background:var(--blue);color:#fff;font-weight:800;font-size:16px;text-decoration:none;border:0;box-shadow:0 10px 22px #2458e040;transition:background .15s,transform .15s}
+.btn:hover{background:#1c48c0;transform:translateY(-1px)}
 .btn svg{width:19px;height:19px}
-.video{position:relative;border-radius:14px;overflow:hidden;background:#0d1b2a;aspect-ratio:16/9}
-.video button{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;background:#0d1b2a;display:block}
+.video{position:relative;border-radius:16px;overflow:hidden;background:#0b1630;aspect-ratio:16/9}
+.video button{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;background:#0b1630;display:block;cursor:pointer}
 .video img{width:100%;height:100%;object-fit:cover;display:block;opacity:.92}
-.video .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:70px;height:50px;border-radius:14px;background:var(--yt);display:grid;place-items:center;box-shadow:0 8px 24px #0006}
+.video .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:70px;height:50px;border-radius:14px;background:var(--yt);display:grid;place-items:center;box-shadow:0 8px 24px #0006;transition:transform .2s}
+.video button:hover .play{transform:translate(-50%,-50%) scale(1.08)}
 .video .play svg{width:26px;height:26px}
-.video .cap{position:absolute;left:12px;bottom:10px;background:#000b;color:#fff;font-size:13px;font-weight:650;padding:5px 10px;border-radius:8px}
+.video .cap{position:absolute;left:12px;bottom:10px;background:#000b;color:#fff;font-size:13px;font-weight:700;padding:5px 10px;border-radius:8px}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.yt-link{display:inline-flex;align-items:center;gap:6px;margin-top:8px;font-size:13.5px;color:#a14b44;font-weight:600;text-decoration:none}
+.yt-link{display:inline-flex;align-items:center;gap:6px;margin-top:8px;font-size:13.5px;color:#c4352b;font-weight:700;text-decoration:none}
 .yt-link:hover{text-decoration:underline}
-.soon{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:6px;aspect-ratio:16/9;border-radius:14px;background:repeating-linear-gradient(135deg,#f3f6fa 0 12px,#eef2f7 12px 24px);border:1px dashed #cbd8e6;color:#56708b;padding:18px}
-.soon strong{font-family:var(--serif);font-size:18px;color:#24425f}
-.soon span{font-size:14px}
-.empty{display:none;text-align:center;color:var(--muted);padding:40px 10px}
-footer{border-top:1px solid var(--line);background:#fff;padding:26px 0 34px;color:var(--muted);font-size:14px}
+.soon{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:6px;aspect-ratio:16/9;border-radius:16px;background:repeating-linear-gradient(135deg,#f4f7fb 0 12px,#eef3f9 12px 24px);border:1.5px dashed #c9d7e8;color:#56708b;padding:18px}
+.soon strong{font-weight:800;font-size:17px;color:#24425f}
+.soon span{font-size:14px;font-weight:500}
+.empty{display:none;text-align:center;color:var(--muted);padding:40px 10px;font-weight:600}
+.empty button{margin-top:12px;height:44px;padding:0 18px;border-radius:14px;border:0;background:var(--blue);color:#fff;font-weight:800;cursor:pointer}
+
+/* ===== Altlıq ===== */
+footer{background:var(--navy);color:#c3d4f5;padding:30px 0 110px;font-size:14px;font-weight:600}
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
-footer b{color:var(--ink);font-family:var(--serif);font-size:16px}
-footer a{text-decoration:none;font-weight:600;color:#3a5470}
-footer a:hover{color:var(--blue)}
-@media(max-width:700px){
- .wrap{padding:0 16px}
- .hero{padding:26px 0 70px}
- .hero h1{margin-top:28px}
- .hero p{font-size:15.5px}
- .pill{height:42px;padding:0 15px;font-size:14px}
- .panel{grid-template-columns:1fr}
- .head{padding:14px 14px;gap:12px}
- .body{padding:0 14px 14px}
- .num{width:36px;height:36px;font-size:14px}
- .ttl strong{font-size:17px}
+footer b{color:#fff;font-weight:800;font-size:16px}
+footer a{text-decoration:none;color:#fff}
+footer a:hover{color:var(--yellow)}
+
+/* ===== Köməkçi bot ===== */
+.fab{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;align-items:center;gap:10px;height:58px;padding:0 20px 0 8px;border-radius:29px;border:0;background:linear-gradient(180deg,var(--blue2),#1f4fd6);color:#fff;font-weight:800;font-size:15.5px;box-shadow:0 14px 34px #1f4fd666;cursor:pointer;transition:transform .2s}
+.fab:hover{transform:translateY(-2px)}
+.fab .av{position:relative;width:42px;height:42px;border-radius:50%;background:#0b1630;display:grid;place-items:center}
+.fab .av svg{width:30px;height:30px}
+.fab .av::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid #ffffff80;animation:ping 2.4s ease-out infinite}
+@keyframes ping{from{transform:scale(.9);opacity:1}to{transform:scale(1.35);opacity:0}}
+.fab.hide{display:none}
+.bot{position:fixed;right:20px;bottom:20px;z-index:70;width:400px;max-width:calc(100vw - 40px);height:min(620px,calc(100vh - 40px));display:flex;flex-direction:column;background:#fff;border-radius:24px;box-shadow:0 30px 80px #0b163055,0 0 0 1px #0b16300f;overflow:hidden;transform-origin:bottom right;animation:pop .22s ease}
+.bot[hidden]{display:none}
+@keyframes pop{from{opacity:0;transform:scale(.94) translateY(10px)}}
+.bh{display:flex;align-items:center;gap:12px;padding:14px 14px 14px 16px;background:linear-gradient(160deg,#13285a,#0b1630);color:#fff}
+.bh .av{width:42px;height:42px;border-radius:50%;background:#1f4fd6;display:grid;place-items:center;flex:none}
+.bh .av svg{width:30px;height:30px}
+.bh b{display:block;font-weight:800;font-size:15.5px}
+.bh small{display:flex;align-items:center;gap:6px;font-weight:600;font-size:12.5px;color:var(--sky)}
+.bh small i{width:8px;height:8px;border-radius:50%;background:var(--wa);box-shadow:0 0 0 3px #25d36633}
+.bh .x{margin-left:auto;width:40px;height:40px;border-radius:12px;border:0;background:#ffffff1a;color:#fff;display:grid;place-items:center;cursor:pointer}
+.bh .x svg{width:20px;height:20px}
+.msgs{flex:1;overflow-y:auto;padding:16px 14px 8px;background:#f5f8fd;display:flex;flex-direction:column;gap:10px;scroll-behavior:smooth}
+.m{max-width:88%;padding:11px 14px;border-radius:18px;font-size:14.5px;line-height:1.45;font-weight:500;animation:min .2s ease}
+@keyframes min{from{opacity:0;transform:translateY(6px)}}
+.m.b{align-self:flex-start;background:#fff;border:1px solid var(--line);border-bottom-left-radius:6px;color:#1d2b45}
+.m.u{align-self:flex-end;background:var(--blue);color:#fff;border-bottom-right-radius:6px;font-weight:600}
+.m p{margin:0}
+.m p+p{margin-top:6px}
+.m a{color:var(--blue);font-weight:700}
+.m .tc{margin-top:8px;padding:10px 12px;border-radius:14px;background:#f3f7ff;border:1px solid #dbe6f8}
+.m .tc b{display:block;font-weight:800;font-size:14px;line-height:1.3;color:#0f1b33}
+.m .tc small{display:block;margin-top:3px;font-weight:600;font-size:12.5px;color:var(--muted)}
+.m .tc .acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.m .tc .acts a,.m .tc .acts button{height:32px;padding:0 12px;border-radius:10px;border:0;font-weight:800;font-size:12.5px;display:inline-flex;align-items:center;gap:6px;text-decoration:none;cursor:pointer}
+.m .tc .acts a{background:var(--blue);color:#fff}
+.m .tc .acts button{background:#fff;border:1px solid #d5e0ef;color:#34486a}
+.m .row{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.m .row a,.m .row button{height:34px;padding:0 12px;border-radius:10px;background:#eef3fb;color:#1f3d6b;font-weight:800;font-size:13px;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
+.m .row button{border:0;cursor:pointer;font-family:inherit}
+.m .row a.wa{background:var(--wa);color:#fff}
+.typing{align-self:flex-start;display:flex;gap:4px;padding:14px 16px;border-radius:18px;background:#fff;border:1px solid var(--line)}
+.typing i{width:7px;height:7px;border-radius:50%;background:#9db0cc;animation:tp 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes tp{50%{transform:translateY(-4px);background:#3a70f5}}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:8px 12px;background:#f5f8fd;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;height:34px;padding:0 13px;border-radius:17px;border:1px solid #d3def0;background:#fff;color:#28446f;font-weight:700;font-size:13px;cursor:pointer;white-space:nowrap}
+.chips button:hover{border-color:var(--blue);color:var(--blue)}
+.bf{display:flex;gap:8px;padding:10px 12px 12px;border-top:1px solid var(--line);background:#fff}
+.bf input{flex:1;min-width:0;height:46px;border:1.5px solid #d5e0ef;border-radius:14px;padding:0 14px;font-size:16px;font-weight:600;outline:none}
+.bf input:focus{border-color:var(--blue2)}
+.bf button{width:46px;height:46px;border-radius:14px;border:0;background:var(--blue);color:#fff;display:grid;place-items:center;cursor:pointer}
+.bf button svg{width:20px;height:20px}
+
+@media(max-width:900px){
+ .cgrid{grid-template-columns:repeat(3,1fr)}
+ #globe{right:-120px;top:40px;width:420px;height:420px;opacity:.55}
 }
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:640px){
+ .wrap{padding:0 16px}
+ .hero{padding:20px 0 58px}
+ #globe{right:-150px;top:70px;width:340px;height:340px;opacity:.45}
+ .soc a{width:38px;height:38px}
+ .soc a.ig{display:none}
+ .kicker{margin-top:34px;font-size:11.5px;letter-spacing:2.4px}
+ .lead{font-size:15.5px}
+ .search input{height:56px;font-size:16px}
+ .cgrid{grid-template-columns:repeat(2,1fr);gap:10px}
+ .cat{padding:14px 12px 12px}
+ .lrow{grid-template-columns:1fr;gap:10px}
+ .lc{min-height:0}
+ .bar{margin:28px -16px 0;padding:10px 16px}
+ .panel{grid-template-columns:1fr}
+ .head{padding:13px 13px;gap:12px}
+ .body{padding:0 13px 13px}
+ .num{width:36px;height:36px;font-size:14px}
+ .ttl strong{font-size:15.5px}
+ .fab{right:14px;bottom:14px;height:54px;font-size:14.5px}
+ .bot{right:0;bottom:0;width:100%;max-width:100%;height:88vh;height:88dvh;border-radius:24px 24px 0 0}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 <header class="hero">
+ <svg class="topo" viewBox="0 0 1600 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M585,140 580,156 569,171 553,185 534,197 512,206 489,213 466,219 445,223 425,227 409,230 396,235 386,241 378,248 371,258 365,270 358,284 349,298 338,313 325,327 309,339 290,348 270,354 249,357 229,355 209,350 190,342 174,331 159,319 147,306 137,294 127,282 118,271 108,262 96,254 83,247 67,241 49,235 29,228 9,221 -11,211 -30,200 -46,187 -57,172 -64,156 -65,140 -60,124 -49,109 -33,95 -14,83 8,74 31,67 54,61 75,57 95,53 111,50 124,45 134,39 142,32 149,22 155,10 162,-4 171,-18 182,-33 195,-47 211,-59 230,-68 250,-74 271,-77 291,-75 311,-70 330,-62 346,-51 361,-39 373,-26 383,-14 393,-2 402,9 412,18 424,26 437,33 453,39 471,45 491,52 511,59 531,69 550,80 566,93 577,108 584,124Z"/><path d="M536,140 529,154 517,166 501,177 483,186 464,193 444,199 426,204 410,207 396,211 385,216 377,221 370,228 365,237 361,248 356,260 350,273 342,286 332,299 319,310 304,320 287,326 269,330 251,330 233,326 216,320 200,312 187,302 175,291 165,280 156,270 147,261 138,253 127,246 115,241 101,236 86,231 69,226 51,220 33,213 16,204 1,193 -10,181 -17,168 -19,154 -16,140 -9,126 3,114 19,103 37,94 56,87 76,81 94,76 110,73 124,69 135,64 143,59 150,52 155,43 159,32 164,20 170,7 178,-6 188,-19 201,-30 216,-40 233,-46 251,-50 269,-50 287,-46 304,-40 320,-32 333,-22 345,-11 355,-0 364,10 373,19 382,27 393,34 405,39 419,44 434,49 451,54 469,60 487,67 504,76 519,87 530,99 537,112 539,126Z"/><path d="M487,140 478,151 466,161 452,169 436,176 421,182 406,187 392,191 381,194 372,198 365,203 360,210 357,217 354,227 351,237 347,248 341,260 334,272 324,282 312,291 299,297 284,301 268,302 252,301 237,296 223,290 211,282 200,273 190,265 181,256 173,248 165,241 156,236 146,231 134,228 121,224 106,220 91,216 75,211 61,204 47,196 37,186 30,175 27,164 28,152 33,140 42,129 54,119 68,111 84,104 99,98 114,93 128,89 139,86 148,82 155,77 160,70 163,63 166,53 169,43 173,32 179,20 186,8 196,-2 208,-11 221,-17 236,-21 252,-22 268,-21 283,-16 297,-10 309,-2 320,7 330,15 339,24 347,32 355,39 364,44 374,49 386,52 399,56 414,60 429,64 445,69 459,76 473,84 483,94 490,105 493,116 492,128Z"/><path d="M439,140 430,149 419,156 407,163 395,168 383,172 372,176 363,179 356,183 351,187 347,193 345,199 344,207 342,216 340,225 336,235 331,245 324,254 315,262 304,268 292,272 280,274 266,273 254,271 242,266 231,260 221,253 212,246 204,239 197,233 190,228 182,223 174,220 164,217 153,214 141,212 129,209 116,205 103,200 92,194 83,186 76,178 72,169 72,159 75,149 81,140 90,131 101,124 113,117 125,112 137,108 148,104 157,101 164,97 169,93 173,87 175,81 176,73 178,64 180,55 184,45 189,35 196,26 205,18 216,12 228,8 240,6 254,7 266,9 278,14 289,20 299,27 308,34 316,41 323,47 330,52 338,57 346,60 356,63 367,66 379,68 391,71 404,75 417,80 428,86 437,94 444,102 448,111 448,121 445,131Z"/><path d="M393,140 385,146 376,152 367,156 358,160 350,164 343,167 338,170 334,173 332,178 331,183 330,189 330,196 329,203 327,211 324,219 319,227 313,234 305,239 296,243 286,245 275,245 265,244 255,240 246,236 238,231 230,226 224,221 217,216 212,212 205,208 199,205 191,203 183,202 174,200 164,198 154,196 144,192 134,188 126,183 120,177 117,170 116,162 117,154 121,147 127,140 135,134 144,128 153,124 162,120 170,116 177,113 182,110 186,107 188,102 189,97 190,91 190,84 191,77 193,69 196,61 201,53 207,46 215,41 224,37 234,35 245,35 255,36 265,40 274,44 282,49 290,54 296,59 303,64 308,68 315,72 321,75 329,77 337,78 346,80 356,82 366,84 376,88 386,92 394,97 400,103 403,110 404,118 403,126 399,133Z"/><path d="M350,140 344,144 338,148 332,151 327,154 322,156 318,159 316,161 314,165 314,168 314,173 314,178 314,183 313,189 312,195 309,201 305,206 299,210 293,213 286,215 279,216 271,215 264,213 257,211 250,207 244,204 239,200 234,197 230,194 225,191 220,189 215,188 209,187 203,186 195,185 188,183 181,181 174,179 168,175 163,171 160,166 158,161 159,156 161,150 165,145 170,140 176,136 182,132 188,129 193,126 198,124 202,121 204,119 206,115 206,112 206,107 206,102 206,97 207,91 208,85 211,79 215,74 221,70 227,67 234,65 241,64 249,65 256,67 263,69 270,73 276,76 281,80 286,83 290,86 295,89 300,91 305,92 311,93 317,94 325,95 332,97 339,99 346,101 352,105 357,109 360,114 362,119 361,124 359,130 355,135Z"/><path d="M312,140 309,142 305,145 302,146 299,148 297,150 296,151 295,153 295,156 295,158 295,161 296,165 296,169 295,172 294,176 292,179 289,182 285,184 281,186 276,186 271,186 267,185 262,184 258,182 254,180 251,178 248,176 245,174 242,172 239,171 235,171 232,170 228,170 224,169 219,169 214,168 210,166 206,164 203,162 201,159 199,156 199,153 200,149 202,146 205,143 208,140 211,138 215,135 218,134 221,132 223,130 224,129 225,127 225,124 225,122 225,119 224,115 224,111 225,108 226,104 228,101 231,98 235,96 239,94 244,94 249,94 253,95 258,96 262,98 266,100 269,102 272,104 275,106 278,108 281,109 285,109 288,110 292,110 296,111 301,111 306,112 310,114 314,116 317,118 319,121 321,124 321,127 320,131 318,134 315,137Z"/><path d="M1531,420 1539,435 1543,450 1545,465 1544,481 1539,496 1530,510 1519,523 1504,534 1489,545 1472,554 1454,562 1437,569 1420,577 1404,584 1388,592 1373,601 1357,611 1341,621 1324,632 1305,643 1284,654 1262,663 1238,670 1213,674 1187,676 1162,674 1138,668 1116,660 1096,648 1079,634 1065,617 1054,600 1047,583 1041,565 1037,549 1034,533 1031,519 1027,505 1022,493 1015,482 1007,470 998,459 988,447 978,434 969,420 961,405 957,390 955,375 956,359 961,344 970,330 981,317 996,306 1011,295 1028,286 1046,278 1063,271 1080,263 1096,256 1112,248 1127,239 1143,229 1159,219 1176,208 1195,197 1216,186 1238,177 1262,170 1287,166 1313,164 1338,166 1362,172 1384,180 1404,192 1421,206 1435,223 1446,240 1453,257 1459,275 1463,291 1466,307 1469,321 1473,335 1478,347 1485,358 1493,370 1502,381 1512,393 1522,406Z"/><path d="M1505,420 1511,433 1515,447 1515,461 1513,474 1507,487 1498,500 1487,511 1474,521 1460,530 1445,538 1430,545 1416,553 1402,560 1388,568 1375,576 1362,585 1348,595 1333,605 1317,615 1300,624 1281,633 1261,640 1239,645 1217,647 1194,647 1173,643 1152,636 1134,627 1118,615 1105,601 1094,586 1086,571 1080,556 1075,542 1071,528 1067,516 1063,504 1057,494 1051,484 1042,474 1033,465 1023,455 1013,444 1003,432 995,420 989,407 985,393 985,379 987,366 993,353 1002,340 1013,329 1026,319 1040,310 1055,302 1070,295 1084,287 1098,280 1112,272 1125,264 1138,255 1152,245 1167,235 1183,225 1200,216 1219,207 1239,200 1261,195 1283,193 1306,193 1327,197 1348,204 1366,213 1382,225 1395,239 1406,254 1414,269 1420,284 1425,298 1429,312 1433,324 1437,336 1443,346 1449,356 1458,366 1467,375 1477,385 1487,396 1497,408Z"/><path d="M1478,420 1482,432 1484,444 1484,456 1480,468 1474,479 1466,489 1455,499 1444,507 1432,515 1419,522 1407,529 1395,536 1384,543 1373,551 1361,559 1350,568 1338,577 1325,586 1311,595 1295,603 1278,610 1259,615 1240,617 1221,618 1202,615 1184,610 1167,603 1153,593 1140,582 1130,570 1122,557 1115,544 1110,532 1106,520 1101,510 1097,500 1091,491 1084,483 1077,476 1068,468 1058,460 1048,451 1038,441 1029,431 1022,420 1018,408 1016,396 1016,384 1020,372 1026,361 1034,351 1045,341 1056,333 1068,325 1081,318 1093,311 1105,304 1116,297 1127,289 1139,281 1150,272 1162,263 1175,254 1189,245 1205,237 1222,230 1241,225 1260,223 1279,222 1298,225 1316,230 1333,237 1347,247 1360,258 1370,270 1378,283 1385,296 1390,308 1394,320 1399,330 1403,340 1409,349 1416,357 1423,364 1432,372 1442,380 1452,389 1462,399 1471,409Z"/><path d="M1448,420 1452,430 1453,440 1451,451 1447,461 1441,470 1433,479 1424,487 1414,494 1404,501 1394,507 1384,513 1375,520 1365,526 1356,534 1347,541 1337,549 1327,557 1315,565 1303,572 1289,579 1274,584 1258,587 1242,588 1226,586 1210,583 1196,577 1182,570 1171,561 1161,551 1153,541 1147,530 1142,520 1137,510 1133,502 1128,494 1123,487 1116,480 1109,474 1101,468 1092,462 1082,455 1073,447 1064,439 1057,430 1052,420 1048,410 1047,400 1049,389 1053,379 1059,370 1067,361 1076,353 1086,346 1096,339 1106,333 1116,327 1125,320 1135,314 1144,306 1153,299 1163,291 1173,283 1185,275 1197,268 1211,261 1226,256 1242,253 1258,252 1274,254 1290,257 1304,263 1318,270 1329,279 1339,289 1347,299 1353,310 1358,320 1363,330 1367,338 1372,346 1377,353 1384,360 1391,366 1399,372 1408,378 1418,385 1427,393 1436,401 1443,410Z"/><path d="M1417,420 1419,429 1419,437 1417,445 1412,454 1407,461 1400,468 1392,475 1384,480 1376,486 1369,492 1361,497 1354,503 1347,509 1340,516 1332,522 1324,529 1315,536 1305,542 1294,548 1282,552 1270,555 1257,557 1243,556 1230,554 1218,550 1207,545 1197,538 1188,530 1181,522 1175,514 1170,506 1165,498 1161,491 1157,485 1152,479 1146,474 1140,470 1132,465 1124,460 1116,455 1107,449 1099,443 1092,436 1087,428 1083,420 1081,411 1081,403 1083,395 1088,386 1093,379 1100,372 1108,365 1116,360 1124,354 1131,348 1139,343 1146,337 1153,331 1160,324 1168,318 1176,311 1185,304 1195,298 1206,292 1218,288 1230,285 1243,283 1257,284 1270,286 1282,290 1293,295 1303,302 1312,310 1319,318 1325,326 1330,334 1335,342 1339,349 1343,355 1348,361 1354,366 1360,370 1368,375 1376,380 1384,385 1393,391 1401,397 1408,404 1413,412Z"/><path d="M1384,420 1385,427 1384,434 1381,440 1377,446 1372,452 1367,457 1361,463 1355,467 1349,472 1343,476 1338,481 1333,486 1327,491 1322,497 1316,502 1309,508 1302,513 1294,517 1285,521 1275,524 1265,526 1255,526 1245,525 1235,522 1226,518 1218,513 1210,508 1204,502 1199,495 1194,489 1190,484 1187,478 1183,474 1178,470 1174,466 1168,463 1162,460 1155,456 1148,453 1141,449 1134,444 1128,439 1122,433 1118,427 1116,420 1115,413 1116,406 1119,400 1123,394 1128,388 1133,383 1139,377 1145,373 1151,368 1157,364 1162,359 1167,354 1173,349 1178,343 1184,338 1191,332 1198,327 1206,323 1215,319 1225,316 1235,314 1245,314 1255,315 1265,318 1274,322 1282,327 1290,332 1296,338 1301,345 1306,351 1310,356 1313,362 1317,366 1322,370 1326,374 1332,377 1338,380 1345,384 1352,387 1359,391 1366,396 1372,401 1378,407 1382,413Z"/><path d="M1348,420 1348,425 1347,430 1345,435 1342,439 1338,443 1334,447 1330,451 1326,454 1322,458 1318,461 1314,465 1311,469 1307,472 1303,477 1299,481 1294,484 1288,488 1282,491 1275,493 1268,495 1261,495 1254,495 1246,493 1240,491 1233,488 1228,484 1223,480 1219,476 1215,472 1212,468 1209,464 1206,461 1202,458 1198,456 1194,454 1189,452 1184,450 1179,447 1173,445 1168,442 1163,438 1158,434 1155,430 1153,425 1152,420 1152,415 1153,410 1155,405 1158,401 1162,397 1166,393 1170,389 1174,386 1178,382 1182,379 1186,375 1189,371 1193,368 1197,363 1201,359 1206,356 1212,352 1218,349 1225,347 1232,345 1239,345 1246,345 1254,347 1260,349 1267,352 1272,356 1277,360 1281,364 1285,368 1288,372 1291,376 1294,379 1298,382 1302,384 1306,386 1311,388 1316,390 1321,393 1327,395 1332,398 1337,402 1342,406 1345,410 1347,415Z"/><path d="M1311,420 1311,423 1310,426 1308,429 1306,432 1304,434 1301,436 1299,439 1297,441 1294,443 1292,446 1290,448 1288,450 1286,453 1283,455 1280,458 1277,460 1274,462 1270,464 1266,465 1261,465 1257,465 1252,465 1248,464 1244,462 1240,460 1237,457 1234,455 1232,453 1229,450 1227,448 1225,446 1223,445 1221,444 1218,442 1215,441 1211,440 1208,439 1204,438 1201,436 1197,434 1194,432 1192,429 1190,426 1189,423 1189,420 1189,417 1190,414 1192,411 1194,408 1196,406 1199,404 1201,401 1203,399 1206,397 1208,394 1210,392 1212,390 1214,387 1217,385 1220,382 1223,380 1226,378 1230,376 1234,375 1239,375 1243,375 1248,375 1252,376 1256,378 1260,380 1263,383 1266,385 1268,387 1271,390 1273,392 1275,394 1277,395 1279,396 1282,398 1285,399 1289,400 1292,401 1296,402 1299,404 1303,406 1306,408 1308,411 1310,414 1311,417Z"/><path d="M954,560 958,570 959,580 959,591 958,601 954,611 949,620 942,629 933,638 923,645 912,652 901,658 889,663 876,667 864,671 851,674 839,676 826,678 814,680 802,681 790,682 778,683 766,683 754,683 742,683 730,682 718,681 706,680 694,677 683,674 671,671 661,666 651,661 641,655 633,648 625,641 619,634 613,626 608,618 604,610 601,602 599,593 597,585 595,577 594,568 593,560 592,552 592,543 592,534 592,525 593,516 594,507 596,497 599,488 603,478 609,469 615,459 623,451 633,443 643,436 655,429 668,425 682,421 696,419 711,418 725,418 740,420 753,423 766,427 779,431 790,437 801,442 810,448 819,455 827,461 835,466 843,472 850,477 857,482 865,487 873,492 881,496 890,501 899,507 908,512 918,519 926,526 935,533 942,542 949,550Z"/><path d="M924,560 927,568 927,577 926,585 924,594 920,602 915,610 908,617 900,623 892,629 883,634 873,639 863,643 853,646 843,649 833,651 823,653 813,655 803,656 794,658 784,659 775,660 765,660 755,661 745,661 735,660 725,660 716,658 706,656 696,654 687,651 678,647 670,643 663,638 656,632 650,627 644,620 640,614 636,608 632,601 630,594 627,587 625,581 623,574 622,567 621,560 619,553 619,546 618,538 618,531 618,523 620,515 621,507 624,499 628,491 633,483 639,476 646,469 655,463 664,458 674,453 685,450 697,448 709,447 721,446 732,447 744,449 755,452 765,455 775,459 784,463 792,468 800,472 807,477 814,481 820,485 827,489 834,492 840,496 848,499 855,502 863,506 871,510 879,514 888,519 896,524 903,530 910,537 916,544 921,552Z"/><path d="M892,560 893,567 893,573 891,580 888,587 885,593 880,598 874,604 868,609 861,613 854,617 846,620 839,623 831,625 823,628 816,629 808,631 801,633 793,634 786,635 779,637 771,637 764,638 756,639 748,639 741,639 733,638 725,637 718,636 710,634 703,631 696,628 690,625 684,621 679,617 674,612 670,607 666,602 663,597 660,592 657,587 655,582 653,576 652,571 650,566 649,560 647,554 646,549 646,543 646,536 646,530 647,524 649,517 651,511 655,505 659,499 665,494 671,489 678,484 686,481 694,478 703,476 712,474 721,474 730,474 739,475 748,477 756,479 764,482 771,485 778,488 784,491 790,494 796,496 801,499 807,502 812,504 818,506 824,509 831,511 837,513 844,516 851,519 858,523 865,526 871,531 877,536 882,541 886,547 890,553Z"/><path d="M857,560 857,565 856,570 855,574 852,579 849,583 845,587 841,591 836,594 831,597 826,600 820,602 815,604 810,606 805,608 799,609 794,610 789,612 784,613 779,614 773,615 768,616 763,617 757,617 752,617 746,617 740,617 735,616 729,615 724,613 719,611 714,609 709,607 705,604 701,601 698,597 695,594 692,591 690,587 687,583 685,580 684,576 682,572 680,568 679,564 678,560 677,556 676,551 675,547 675,543 676,538 677,533 678,529 680,524 683,520 687,516 691,512 696,509 701,506 707,504 713,502 720,501 726,500 733,500 739,501 746,501 752,503 757,504 763,506 768,508 772,510 777,511 781,513 785,515 790,516 794,518 798,519 803,520 808,522 813,523 818,525 824,527 829,529 834,532 839,535 844,538 848,542 851,546 854,550 856,555Z"/><path d="M820,560 820,563 819,566 818,569 816,572 814,574 811,576 808,579 805,580 802,582 799,584 796,585 793,586 790,587 787,589 784,590 781,591 778,591 775,592 771,593 768,594 765,594 762,595 758,595 755,595 751,595 748,595 744,595 741,594 738,593 735,592 732,590 729,589 726,587 724,585 722,583 720,581 718,579 716,577 715,574 714,572 712,570 711,567 710,565 709,563 708,560 707,557 707,555 707,552 707,549 707,546 708,543 709,540 711,538 713,535 715,533 718,531 721,529 725,527 728,526 732,525 736,525 740,525 744,525 748,525 752,526 755,526 758,527 762,528 765,529 767,530 770,531 773,531 776,532 778,533 781,533 784,534 787,535 791,535 794,536 798,537 801,539 804,540 808,542 811,544 813,546 816,548 818,551 819,554 820,557Z"/><path d="M1663,60 1668,68 1672,77 1674,87 1674,96 1672,105 1667,113 1659,121 1650,128 1639,133 1627,137 1615,140 1602,142 1590,143 1579,144 1568,145 1559,147 1550,149 1541,152 1533,156 1525,160 1515,166 1505,171 1494,176 1482,181 1470,184 1456,186 1443,187 1430,185 1418,182 1407,176 1398,169 1390,161 1385,152 1381,143 1379,133 1378,124 1377,115 1377,107 1376,100 1374,93 1371,87 1367,80 1362,74 1356,67 1350,60 1344,52 1338,44 1334,35 1332,25 1333,16 1335,7 1340,-1 1347,-9 1356,-15 1366,-21 1378,-25 1390,-28 1402,-30 1414,-32 1425,-33 1436,-34 1446,-36 1456,-38 1465,-41 1475,-44 1484,-47 1495,-50 1506,-54 1517,-57 1529,-59 1541,-59 1554,-59 1566,-57 1577,-53 1587,-48 1596,-42 1603,-35 1609,-27 1614,-19 1618,-11 1621,-3 1623,4 1626,12 1630,18 1634,25 1639,31 1644,38 1651,45 1657,52Z"/><path d="M1631,60 1635,67 1637,74 1638,81 1637,88 1634,95 1629,101 1622,107 1614,112 1606,115 1596,118 1586,120 1577,122 1568,123 1560,124 1553,126 1546,128 1539,130 1533,133 1527,137 1520,142 1513,146 1504,151 1495,155 1486,158 1475,160 1465,161 1455,160 1445,158 1436,154 1428,149 1422,143 1417,137 1413,129 1411,122 1409,115 1408,108 1407,102 1406,96 1404,91 1401,86 1398,81 1393,76 1388,71 1383,66 1378,60 1373,54 1369,47 1367,40 1366,32 1367,25 1370,18 1375,12 1381,7 1389,2 1398,-2 1407,-5 1416,-7 1426,-9 1434,-10 1443,-11 1451,-13 1458,-15 1465,-17 1472,-19 1480,-22 1488,-25 1496,-29 1504,-31 1514,-33 1523,-35 1533,-35 1542,-34 1551,-32 1560,-28 1567,-24 1574,-19 1579,-13 1583,-7 1587,-0 1590,6 1593,12 1595,17 1598,22 1602,27 1606,32 1611,37 1616,42 1621,48 1627,54Z"/><path d="M1597,60 1600,65 1601,70 1600,75 1599,80 1596,85 1592,89 1586,93 1580,96 1574,98 1567,100 1560,102 1554,103 1548,104 1543,106 1538,107 1533,109 1529,112 1525,115 1520,118 1515,122 1509,125 1503,128 1497,131 1489,133 1482,134 1474,134 1467,133 1460,130 1455,127 1449,123 1445,118 1442,113 1440,108 1438,103 1437,98 1436,93 1435,89 1433,86 1431,82 1428,79 1425,76 1421,72 1416,68 1412,64 1408,60 1405,55 1403,50 1401,45 1402,40 1403,35 1406,30 1410,26 1416,22 1422,19 1428,17 1435,15 1441,13 1448,12 1454,11 1459,9 1465,8 1470,6 1475,4 1480,2 1485,-1 1491,-3 1497,-6 1503,-7 1510,-9 1517,-9 1524,-9 1531,-8 1537,-6 1543,-3 1548,0 1552,4 1556,9 1559,13 1561,17 1564,22 1566,25 1568,29 1571,33 1575,36 1578,40 1582,43 1586,47 1590,51 1594,55Z"/><path d="M1561,60 1562,63 1562,66 1562,69 1560,72 1558,75 1555,78 1551,80 1548,81 1544,83 1540,84 1536,85 1532,86 1529,87 1526,88 1523,89 1521,91 1518,93 1516,95 1513,97 1510,100 1506,102 1502,104 1498,105 1493,106 1489,106 1484,106 1480,104 1476,103 1473,100 1470,98 1468,95 1466,91 1465,88 1464,85 1463,83 1462,80 1461,78 1459,76 1457,74 1455,72 1452,70 1449,68 1447,65 1444,63 1441,60 1440,57 1439,54 1438,51 1439,47 1440,44 1443,42 1446,39 1449,37 1453,35 1457,34 1461,33 1465,32 1469,31 1472,30 1475,29 1478,28 1481,27 1484,25 1487,23 1491,22 1494,20 1498,19 1502,18 1506,17 1511,17 1515,17 1519,18 1523,20 1526,22 1529,24 1531,27 1533,29 1535,32 1537,34 1539,37 1540,39 1542,41 1544,43 1547,45 1549,47 1552,49 1555,52 1557,54 1560,57Z"/></svg>
+ <canvas id="globe" aria-hidden="true"></canvas>
  <div class="wrap">
-  <div class="brand">
-   <div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg></div>
-   <div><b>Əli Kazımzadə</b><span>COĞRAFİYA</span></div>
+  <div class="top">
+   <a class="brand" href="#">
+    <span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg></span>
+    <span><b>Əli Kazımzadə</b><span>Coğrafiya</span></span>
+   </a>
+   <nav class="soc" aria-label="Sosial şəbəkələr">
+    <a class="wa" href="https://whatsapp.com/channel/0029VbEABXaFHWq8wHJStK2j" target="_blank" rel="noopener" aria-label="WhatsApp kanalı"><svg viewBox="0 0 32 32"><path fill="#fff" d="M16 3.2A12.7 12.7 0 0 0 5.1 22.4L3.4 28.6l6.4-1.7A12.7 12.7 0 1 0 16 3.2zm0 23.2c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.8 1 1-3.7-.3-.4A10.5 10.5 0 1 1 16 26.4zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.6 8.6 0 0 1-4.3-3.7c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.8 1.2 3.2 1.4 3.5c.2.2 2.4 3.7 5.8 5.1 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg></a>
+    <a href="https://www.youtube.com/@alikhazimzadeh" target="_blank" rel="noopener" aria-label="YouTube kanalı"><svg viewBox="0 0 24 24"><path fill="#ff4e45" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8z"/><path fill="#fff" d="M9.7 15.1V8.9l5.8 3.1z"/></svg></a>
+    <a class="ig" href="https://www.instagram.com/alikazimzade_geo/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff" stroke="none"/></svg></a>
+   </nav>
   </div>
-  <h1>Sınaqlar və videoizahlar</h1>
-  <p id="lead">Bütün onlayn sınaqlar bir yerdə. Mövzunun üstünə basın — sınaq və onun videoizahı açılacaq.</p>
-  <div class="hero-links">
-   <a class="pill wa" href="https://whatsapp.com/channel/0029VbEABXaFHWq8wHJStK2j" target="_blank" rel="noopener"><svg viewBox="0 0 32 32"><path fill="#fff" d="M16 3.2A12.7 12.7 0 0 0 5.1 22.4L3.4 28.6l6.4-1.7A12.7 12.7 0 1 0 16 3.2zm0 23.2c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.8 1 1-3.7-.3-.4A10.5 10.5 0 1 1 16 26.4zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.6 8.6 0 0 1-4.3-3.7c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.8 1.2 3.2 1.4 3.5c.2.2 2.4 3.7 5.8 5.1 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg>WhatsApp kanalı</a>
-   <a class="pill" href="https://www.youtube.com/@alikhazimzadeh" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path fill="#ff4e45" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8z"/><path fill="#fff" d="M9.7 15.1V8.9l5.8 3.1z"/></svg>YouTube kanalı</a>
-   <a class="pill" href="https://www.instagram.com/alikazimzade_geo/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff" stroke="none"/></svg>@alikazimzade_geo</a>
-  </div>
+  <p class="kicker">ONLAYN SINAQLAR · VİDEOİZAHLAR</p>
+  <h1>Coğrafiya sınaqları <em>bir yerdə</em></h1>
+  <p class="lead">Mövzunu tap, sınağı işlə, sonra videoizahına bax.</p>
+  <label class="search" id="sbox"><span class="sr">Mövzu axtar</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="Mövzu axtar: iqlim, vulkan…" autocomplete="off" enterkeyhint="search"><button class="clear" type="button" aria-label="Axtarışı təmizlə"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></label>
+  <div class="stats" id="stats"></div>
  </div>
 </header>
 
-<div class="wrap">
- <div class="controls">
-  <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="Mövzu axtar: məsələn, iqlim, litosfer, miqyas…" autocomplete="off" aria-label="Mövzu axtar"></label>
-  <div class="tabs" role="group" aria-label="Sınaq növü">
-   <button class="tab" data-f="all" aria-pressed="true">Hamısı<small id="c-all"></small></button>
-   <button class="tab" data-f="m" aria-pressed="false">Mövzu sınaqları<small id="c-m"></small></button>
-   <button class="tab" data-f="u" aria-pressed="false">Bölmə, qarışıq və aylıq<small id="c-u"></small></button>
-  </div>
- </div>
-</div>
+<section class="wrap cats" aria-label="Bölmələr">
+ <div class="cgrid" id="cgrid"></div>
+</section>
 
-<main class="wrap">
- <section class="sec" id="sec-m">
-  <h2>Mövzu sınaqları</h2>
-  <p class="sub">Proqram ardıcıllığı ilə — bir mövzu, bir sınaq.</p>
-  <div class="list" id="list-m"></div>
- </section>
- <section class="sec" id="sec-u">
-  <h2>Bölmə, qarışıq və aylıq sınaqlar</h2>
-  <p class="sub">Bir neçə mövzunu əhatə edən DİM formatlı sınaqlar.</p>
-  <div class="list" id="list-u"></div>
- </section>
- <p class="empty" id="empty">Bu sözlə mövzu tapılmadı.</p>
+<section class="wrap" id="latest-sec" aria-label="Ən yeni sınaqlar">
+ <div class="shead"><h2 class="h">Ən yeni sınaqlar</h2><span>Kanalda son paylaşılanlar</span></div>
+ <div class="lrow" id="latest"></div>
+</section>
+
+<main class="wrap" id="main">
+ <div class="bar" id="bar"><span class="info" id="info"></span><button type="button" id="reset" hidden>Hamısını göstər</button></div>
+ <div id="groups"></div>
+ <div class="empty" id="empty"><p>Bu sözlə sınaq tapılmadı.</p><button type="button" id="askbot">Köməkçidən soruş</button></div>
 </main>
 
 <footer>
@@ -151,6 +288,14 @@ footer a:hover{color:var(--blue)}
   <span><a href="https://whatsapp.com/channel/0029VbEABXaFHWq8wHJStK2j" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://www.youtube.com/@alikhazimzadeh" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.instagram.com/alikazimzade_geo/" target="_blank" rel="noopener">Instagram</a></span>
  </div>
 </footer>
+
+<button class="fab" id="fab" type="button" aria-haspopup="dialog" aria-controls="bot"><span class="av"><svg viewBox="0 0 32 32" fill="none" stroke="#a9c8ff" stroke-width="1.6"><circle cx="16" cy="16" r="10"/><ellipse cx="16" cy="16" rx="4.5" ry="10"/><path d="M6 16h20M7.5 11h17M7.5 21h17"/><circle cx="24" cy="8" r="3" fill="#ffd23f" stroke="none"/></svg></span>Sual ver</button>
+<div class="bot" id="bot" role="dialog" aria-modal="false" aria-label="Sınaq köməkçisi" hidden>
+ <div class="bh"><span class="av"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="1.6"><circle cx="16" cy="16" r="10"/><ellipse cx="16" cy="16" rx="4.5" ry="10"/><path d="M6 16h20M7.5 11h17M7.5 21h17"/></svg></span><span><b>Coğrafiya köməkçisi</b><small><i></i>Onlayn · sınaq tapmağa kömək edir</small></span><button class="x" type="button" id="bx" aria-label="Bağla"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+ <div class="msgs" id="msgs" aria-live="polite"></div>
+ <div class="chips" id="chips"></div>
+ <form class="bf" id="bf" autocomplete="off"><input id="bi" type="text" placeholder="Sualınızı yazın…" aria-label="Sualınız" enterkeyhint="send"><button type="submit" aria-label="Göndər"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></form>
+</div>
 
 <!-- Yeni sınaq əlavə etmək üçün yalnız bu siyahıya bir sətir əlavə edin (README.txt-ə baxın). -->
 <script id="tests" type="application/json">{
@@ -371,79 +516,332 @@ footer a:hover{color:var(--blue)}
 }</script>
 <script>
 (function(){
+ 'use strict';
  var DATA=JSON.parse(document.getElementById('tests').textContent);
+ var WA='https://whatsapp.com/channel/0029VbEABXaFHWq8wHJStK2j',YT='https://www.youtube.com/@alikhazimzadeh',IG='https://www.instagram.com/alikazimzade_geo/';
+ function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+ function norm(s){return String(s).toLocaleLowerCase('az').replace(/i̇/g,'i').replace(/ə/g,'e').replace(/ı/g,'i').replace(/ö/g,'o').replace(/ü/g,'u').replace(/ş/g,'s').replace(/ç/g,'c').replace(/ğ/g,'g').replace(/[«»"“”„]/g,'').replace(/\u00a0/g,' ')}
+ function parseD(d){var p=String(d).split('.');return new Date(+p[2],+p[1]-1,+p[0])}
+ var now=new Date();
+ function isNew(d){var diff=(now-parseD(d))/864e5;return diff>=-1&&diff<7}
+
+ /* ---- İkonlar ---- */
+ var IC={
+  kart:'<svg viewBox="0 0 24 24" fill="none" stroke="#1f4fd6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z" fill="#fff"/><path d="M9 4v14M15 6v14" stroke="#9db6ea"/><path class="a-route" d="M5 15c2-4 5 1 7-3s4-3 6-6" stroke="#ff7a1a"/><g class="a-bob"><path d="M18 3.2a2.2 2.2 0 0 0-2.2 2.2c0 1.6 2.2 3.8 2.2 3.8s2.2-2.2 2.2-3.8A2.2 2.2 0 0 0 18 3.2z" fill="#ff3b30" stroke="none"/></g></svg>',
+  kai:'<svg viewBox="0 0 24 24" fill="none" stroke-linecap="round"><circle cx="12" cy="12" r="3.6" fill="#ffc21a"/><ellipse cx="12" cy="12" rx="9" ry="9" stroke="#c9b6f2" stroke-width="1.2" stroke-dasharray="2 2"/><g class="a-orbit"><circle cx="21" cy="12" r="2" fill="#5b3fd1"/></g></svg>',
+  lit:'<svg viewBox="0 0 24 24" fill="none" stroke-linejoin="round"><path d="M2 20l6.5-11 4 6 2.5-4 7 9z" fill="#8a6a4b"/><path d="M8.5 9l1.8 3-1.2-.6-1 1.2-.8-1.3z" fill="#fff"/><path d="M15 11l1.6 2.6-1-.4-1 .9z" fill="#ff6b2c"/><circle class="a-smoke" cx="15" cy="7" r="1.6" fill="#b9c3d1"/><path d="M1.5 20h21" stroke="#5a4432" stroke-width="1.6" stroke-linecap="round"/></svg>',
+  atm:'<svg viewBox="0 0 24 24" fill="none"><g class="a-sun"><circle cx="9" cy="9" r="3.4" fill="#ffc21a"/><path d="M9 2.5v1.6M9 14v1.6M2.5 9h1.6M14 9h1.6M4.4 4.4l1.1 1.1M12.5 12.5l1.1 1.1M4.4 13.6l1.1-1.1M12.5 5.5l1.1-1.1" stroke="#ffc21a" stroke-width="1.5" stroke-linecap="round"/></g><path class="a-cloud" d="M8 19.5h10.2a3.6 3.6 0 0 0 .4-7.2 5 5 0 0 0-9.6 1.2A3 3 0 0 0 8 19.5z" fill="#fff" stroke="#3a8fd8" stroke-width="1.5"/></svg>',
+  az:'<svg viewBox="0 0 24 24" fill="none"><g class="a-bob"><path d="M12 2.5a6.5 6.5 0 0 0-6.5 6.5c0 4.8 6.5 11.5 6.5 11.5S18.5 13.8 18.5 9A6.5 6.5 0 0 0 12 2.5z" fill="#11a36a"/><path d="M12 5.2a3.8 3.8 0 1 0 0 7.6" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/><path d="M14.6 7.4l.5 1.1 1.2.1-.9.8.3 1.2-1.1-.6-1 .6.3-1.2-.9-.8 1.2-.1z" fill="#fff"/></g><ellipse cx="12" cy="21.3" rx="4" ry="1" fill="#0b163022"/></svg>',
+  qar:'<svg viewBox="0 0 24 24" fill="none" stroke-linejoin="round"><path class="a-l3" d="M12 15.5l9 -4.2 -9-4.2-9 4.2z" fill="#ffd23f" transform="translate(0 4)"/><path d="M12 13.5l9-4.2-9-4.2-9 4.2z" fill="#3a70f5" transform="translate(0 2)"/><path class="a-l1" d="M12 11.5l9-4.2-9-4.2-9 4.2z" fill="#0b1630"/></svg>'
+ };
+ var CATS=[
+  {id:'kart',n:'Kartoqrafiya',s:'Miqyas, horizontallar, koordinatlar',c1:'#eaf1ff',c2:'#1f4fd6',kw:['kartoq','xerite','miqyas','horizontal','azimut','koordinat','enlik','uzunluq','unvan','tehrif','profil','plan']},
+  {id:'kai',n:'Kainat və Yer',s:'Yerin hərəkəti, Günəş bucağı',c1:'#f1ecff',c2:'#5b3fd1',kw:['kainat','gunes','planet','fesil','saat qurs','qursaq vaxt','dusme bucag','gece','gunduz','qutb gece','qutb gunduz','yerin hereket','ekliptika']},
+  {id:'lit',n:'Litosfer',s:'Tavalar, relyef, süxurlar',c1:'#f6efe7',c2:'#8a5a2b',kw:['litosfer','suxur','faydali','qazinti','tava','vulkan','zelzele','dag','relyef','platforma','geosinklinal','yer qabig','okean dib','tektonik','endogen','ekzogen','mineral','fiord','karst']},
+  {id:'atm',n:'Atmosfer və iqlim',s:'Hava, küləklər, iqlim',c1:'#e8f5ff',c2:'#1d78c4',kw:['atmosfer','iqlim','hava','temperatur','tezyiq','kulek','rutubet','yaginti','bulud','siklon','antisiklon','kutle','radiasiya','musson','passat','buxarlanma']},
+  {id:'az',n:'Azərbaycan',s:'Relyef, tektonika, iqlim',c1:'#e7f7ef',c2:'#11784e',kw:['azerbaycan','baki','xezer','kur ','araz','qafqaz','talis','naxcivan','lenkeran','abseron']},
+  {id:'qar',n:'Bölmə və qarışıq',s:'Bölmə, qarışıq, aylıq',c1:'#fff6d6',c2:'#8a6400',kw:['qarisiq','bolme','ayliq','umumi','dim sinag']}
+ ];
+ var CMAP={};CATS.forEach(function(c){CMAP[c.id]=c});
+ var PRIM=['kart','kai','lit','atm','qar'];
+
+ /* ---- Məlumat ---- */
+ var T=[];
+ [['mövzu','m'],['ümumi','u']].forEach(function(gp){
+  (DATA[gp[0]]||[]).forEach(function(t,i){
+   var s=norm(t.t),c=[];
+   if(gp[1]==='u'){
+    c.push('qar');
+    if(/^atmosfer/.test(s))c.push('atm');
+    if(/^litosfer bolmesi/.test(s))c.push('lit');
+   } else {
+    if(/miqyas|horizontal|koordinat|unvan|xerit|kartoq/.test(s))c.push('kart');
+    if(/planetar|gunes etraf|kainat/.test(s))c.push('kai');
+    if(/litosfer|daxili qurulus|suxur|geosinklinal|platforma|dag|vulkan|relyef|tektonik|endogen|ekzogen|faydali/.test(s))c.push('lit');
+    if(/atmosfer|iqlim/.test(s))c.push('atm');
+    if(/azerbaycan/.test(s))c.push('az');
+    if(!c.length)c.push('qar');
+   }
+   var prim=c.filter(function(x){return PRIM.indexOf(x)>=0})[0]||'qar';
+   T.push({t:t,s:s,st:s.replace(/\([^)]*istisna\)/,' '),g:gp[1],c:c,p:prim,o:T.length,date:parseD(t.d)});
+  });
+ });
+
+ /* ---- Başlıq rəqəmləri ---- */
+ var nv=T.filter(function(x){return x.t.v}).length;
+ document.getElementById('stats').innerHTML='<span><b>'+T.length+'</b>sınaq</span><span><b>'+nv+'</b>videoizah</span><span><b>'+CATS.length+'</b>bölmə</span>';
+
+ /* ---- Bölmə kartları ---- */
+ var cgrid=document.getElementById('cgrid');
+ CATS.forEach(function(c){
+  var n=T.filter(function(x){return x.c.indexOf(c.id)>=0}).length;
+  var b=document.createElement('button');
+  b.type='button';b.className='cat';b.dataset.c=c.id;b.setAttribute('aria-pressed','false');
+  b.style.setProperty('--c1',c.c1);
+  b.innerHTML='<span class="ic">'+IC[c.id]+'</span><b>'+esc(c.n)+'</b><small>'+esc(c.s)+'</small><span class="n">'+n+'</span>';
+  b.addEventListener('click',function(){setCat(cat===c.id?'all':c.id,true)});
+  cgrid.appendChild(b);
+ });
+
+ /* ---- Ən yeni ---- */
+ var latest=T.slice().sort(function(a,b){return b.date-a.date||b.o-a.o}).slice(0,3);
+ var lr=document.getElementById('latest');
+ latest.forEach(function(x){
+  var b=document.createElement('button');b.type='button';b.className='lc';
+  b.innerHTML='<span class="tag">'+(isNew(x.t.d)?'YENİ':esc(CMAP[x.p].n.toUpperCase()))+'</span><b>'+tt(x.t.t)+'</b><small>'+x.t.n+' sual · '+esc(x.t.d)+(x.t.v?' · videoizah var':'')+'</small>';
+  b.addEventListener('click',function(){openTest(x.t.slug)});
+  lr.appendChild(b);
+ });
+
+ /* ---- Siyahı ---- */
  var ICON_GO='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
  var ICON_PLAY='<svg viewBox="0 0 24 24"><path fill="#fff" d="M8 5v14l11-7z"/></svg>';
  var ICON_YT='<svg viewBox="0 0 24 24"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z"/></svg>';
  var CHEV='<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>';
- function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
- function norm(s){return String(s).toLocaleLowerCase('az').replace(/ə/g,'e').replace(/ı/g,'i').replace(/ö/g,'o').replace(/ü/g,'u').replace(/ş/g,'s').replace(/ç/g,'c').replace(/ğ/g,'g').replace(/i̇/g,'i')}
- function parseD(d){var p=d.split('.');return new Date(+p[2],+p[1]-1,+p[0])}
- var now=new Date();
- function isNew(d){var diff=(now-parseD(d))/864e5;return diff>=0&&diff<7}
- var groups={m:DATA['mövzu'],u:DATA['ümumi']};
- var items=[];
- Object.keys(groups).forEach(function(g){
-  var list=document.getElementById('list-'+g);
-  groups[g].forEach(function(t,i){
-   var el=document.createElement('article');
-   el.className='item';el.id=t.slug;el.dataset.g=g;el.dataset.s=norm(t.t);
-   var vid=t.v?'<span class="vid">'+ICON_YT+'Videoizah var</span>':'<span class="vid no">Videoizah tezliklə</span>';
-   el.innerHTML='<button class="head" aria-expanded="false" aria-controls="b-'+t.slug+'"><span class="num">'+(i+1)+'</span><span class="ttl"><strong>'+esc(t.t)+'</strong><span class="meta"><span>'+t.n+' sual'+(t.x?' · '+esc(t.x):'')+'</span><span>'+esc(t.d)+'</span>'+vid+(isNew(t.d)?'<span class="new">Yeni</span>':'')+'</span></span>'+CHEV+'</button><div class="body" id="b-'+t.slug+'"></div>';
-   el.querySelector('.head').addEventListener('click',function(){toggle(el,t)});
-   list.appendChild(el);items.push({el:el,t:t});
-  });
-  document.getElementById('c-'+g).textContent=groups[g].length;
+ var groupsEl=document.getElementById('groups');
+ var G={};
+ PRIM.forEach(function(id){
+  var c=CMAP[id];
+  var sec=document.createElement('section');sec.className='grp';sec.id='g-'+id;
+  sec.style.setProperty('--c1',c.c1);
+  sec.innerHTML='<div class="grp-h"><span class="ic">'+IC[id]+'</span><div><h3>'+esc(c.n)+'</h3><span class="cnt"></span></div></div><div class="list"></div>';
+  groupsEl.appendChild(sec);G[id]={el:sec,list:sec.querySelector('.list'),cnt:sec.querySelector('.cnt')};
  });
- document.getElementById('c-all').textContent=items.length;
+ T.forEach(function(x){
+  var t=x.t,c=CMAP[x.p];
+  var el=document.createElement('article');
+  el.className='item';el.id=t.slug;
+  el.style.setProperty('--c1',c.c1);el.style.setProperty('--c2',c.c2);
+  var vid=t.v?'<span class="vid">'+ICON_YT+'Videoizah var</span>':'<span class="vid no">Videoizah tezliklə</span>';
+  el.innerHTML='<button class="head" aria-expanded="false" aria-controls="b-'+t.slug+'"><span class="num"></span><span class="ttl"><strong>'+tt(t.t)+'</strong><span class="meta"><span>'+t.n+' sual'+(t.x?' · '+esc(t.x):'')+'</span><span>'+esc(t.d)+'</span>'+vid+(x.c.indexOf('az')>=0?'<span class="az">Azərbaycan</span>':'')+(isNew(t.d)?'<span class="new">Yeni</span>':'')+'</span></span>'+CHEV+'</button><div class="body" id="b-'+t.slug+'"></div>';
+  el.querySelector('.head').addEventListener('click',function(){toggle(x)});
+  G[x.p].list.appendChild(el);x.el=el;x.strong=el.querySelector('.ttl strong');x.num=el.querySelector('.num');
+ });
  function panel(t){
   var go='<div class="go"><span class="lbl">Sınaq</span><p>'+t.n+' suallıq onlayn sınaq'+(t.x?' ('+esc(t.x)+')':'')+'. Nəticəni sınağın sonunda görəcəksiniz.</p><a class="btn" href="'+esc(t.u)+'" target="_blank" rel="noopener">Sınağa başla'+ICON_GO+'</a></div>';
   var v;
   if(t.v){
-   v='<div><div class="video"><button type="button" aria-label="Videoizahı oynat: '+esc(t.t)+'"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/'+t.v+'/hqdefault.jpg"><span class="play">'+ICON_PLAY+'</span><span class="cap">Videoizah</span></button></div><a class="yt-link" href="https://www.youtube.com/watch?v='+t.v+'" target="_blank" rel="noopener">'+'YouTube-da aç</a></div>';
+   v='<div><div class="video"><button type="button" aria-label="Videoizahı oynat: '+esc(t.t)+'"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/'+esc(t.v)+'/hqdefault.jpg"><span class="play">'+ICON_PLAY+'</span><span class="cap">Videoizah</span></button></div><a class="yt-link" href="https://www.youtube.com/watch?v='+esc(t.v)+'" target="_blank" rel="noopener">YouTube-da aç</a></div>';
   } else {
    v='<div class="soon"><strong>Videoizah hazırlanır</strong><span>Sualların izahı WhatsApp kanalımızda paylaşılacaq.</span></div>';
   }
   return '<div class="panel">'+go+v+'</div>';
  }
- function closeAll(except){items.forEach(function(o){if(o.el!==except&&o.el.classList.contains('open')){o.el.classList.remove('open');o.el.querySelector('.head').setAttribute('aria-expanded','false');o.el.querySelector('.body').innerHTML='';}})}
- function toggle(el,t,noScroll){
-  var open=!el.classList.contains('open');
-  closeAll(el);
+ function closeAll(except){T.forEach(function(o){if(o!==except&&o.el.classList.contains('open')){o.el.classList.remove('open');o.el.querySelector('.head').setAttribute('aria-expanded','false');o.el.querySelector('.body').innerHTML=''}})}
+ function toggle(x,force,noScroll){
+  var el=x.el,t=x.t;
+  var open=force===undefined?!el.classList.contains('open'):force;
+  closeAll(x);
   var body=el.querySelector('.body');
   if(open){
-   body.innerHTML=panel(t);
-   var b=body.querySelector('.video button');
-   if(b) b.addEventListener('click',function(){
-    var f=document.createElement('iframe');
-    f.src='https://www.youtube-nocookie.com/embed/'+t.v+'?autoplay=1&rel=0';
-    f.title=t.t+' — videoizah';
-    f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-    f.referrerPolicy='strict-origin-when-cross-origin';
-    f.allowFullscreen=true;
-    b.parentNode.replaceChild(f,b);
-   });
+   if(!el.classList.contains('open')){
+    body.innerHTML=panel(t);
+    var b=body.querySelector('.video button');
+    if(b)b.addEventListener('click',function(){
+     var f=document.createElement('iframe');
+     f.src='https://www.youtube-nocookie.com/embed/'+t.v+'?autoplay=1&rel=0';
+     f.title=t.t+' — videoizah';
+     f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+     f.referrerPolicy='strict-origin-when-cross-origin';f.allowFullscreen=true;
+     b.parentNode.replaceChild(f,b);
+    });
+   }
    el.classList.add('open');el.querySelector('.head').setAttribute('aria-expanded','true');
    try{history.replaceState(null,'','#'+t.slug)}catch(e){}
-   if(!noScroll){var r=el.getBoundingClientRect();if(r.top<0||r.top>innerHeight*.55)el.scrollIntoView({behavior:'smooth',block:'start'})}
+   if(!noScroll){var r=el.getBoundingClientRect();if(r.top<60||r.top>innerHeight*.55)scrollToEl(el)}
   } else {
    el.classList.remove('open');el.querySelector('.head').setAttribute('aria-expanded','false');body.innerHTML='';
    try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}
   }
  }
- var f='all';
- function apply(){
-  var q=norm(document.getElementById('q').value.trim());
-  var shown={m:0,u:0};
-  items.forEach(function(o){var ok=(f==='all'||o.el.dataset.g===f)&&(!q||o.el.dataset.s.indexOf(q)>=0);o.el.style.display=ok?'':'none';if(ok)shown[o.el.dataset.g]++});
-  document.getElementById('sec-m').style.display=shown.m?'':'none';
-  document.getElementById('sec-u').style.display=shown.u?'':'none';
-  document.getElementById('empty').style.display=(shown.m+shown.u)?'none':'block';
+ function scrollToEl(el){var y=el.getBoundingClientRect().top+scrollY-70;scrollTo({top:y,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+
+ /* ---- Axtarış və süzgəc ---- */
+ var STOP=['test','testi','testler','var','varmi','mi','mu','haqqinda','uzre','ucun','ile','nece','hansi','istey','isteyirem','ver','goster','tap','olan','mene','zehmet','olmasa','bir','sual','suallar','izah','izahi','video','videosu','videoizah','mov','movzu','movzusu','movzular','bolmesi','hisse','hissesi','ci','cu','nedir','demek','niye','gore','harada','haqda','lazim','olur','edir'];
+ var PHR=[[/saat qursa\w*/,'kai'],[/dusme bucag\w*/,'kai'],[/qutb (gece|gunduz)\w*/,'kai'],[/yerin (oz )?ox\w*/,'kai'],[/gece.gunduz\w*/,'kai'],[/il fesil\w*/,'kai'],[/okean dib\w*/,'lit'],[/yer qabig\w*/,'lit'],[/hava kutle\w*/,'atm'],[/yerli kulek\w*/,'atm'],[/atmosfer tezyiq\w*/,'atm']];
+ function toks(q){return q.split(/[^a-z0-9]+/).filter(function(w){return w.length>=3&&STOP.indexOf(w)<0&&w.slice(0,4)!=='sina'})}
+ function analyze(q){var n=norm(q),pc=[],pr=[];PHR.forEach(function(r){if(r[0].test(n)){pr.push(r[0]);if(pc.indexOf(r[1])<0)pc.push(r[1]);n=n.replace(r[0],' ')}});return{tk:toks(n),pc:pc,pr:pr,raw:norm(q).trim()}}
+ function pre(a,b){var n=Math.min(a.length,b.length,5);return n>=3&&a.slice(0,n)===b.slice(0,n)&&(a.length>=4||a===b)}
+ function kwHit(x,w){return CATS.some(function(c){return x.c.indexOf(c.id)>=0&&c.kw.some(function(k){return pre(k.replace(/\s+/g,''),w)})})}
+ function rate(x,a){
+  var words=x.st.split(/[^a-z0-9]+/),th=0,kh=0;
+  a.tk.forEach(function(w){if(words.some(function(tw){return tw.length>=3&&pre(tw,w)}))th++;else if(kwHit(x,w))kh++});
+  if(a.pr.some(function(re){return re.test(x.st)}))th++;
+  var ph=a.pc.some(function(c){return x.c.indexOf(c)>=0})?1:0;
+  return{th:th,kh:kh,ph:ph};
  }
- document.getElementById('q').addEventListener('input',apply);
- document.querySelectorAll('.tab').forEach(function(b){b.addEventListener('click',function(){f=b.dataset.f;document.querySelectorAll('.tab').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});apply()})});
+ /* Ən uyğunları seçir: əvvəl başlıqda keçənlər (bütün sözlər), sonra bölmə sinonimləri */
+ function search(q,pool){
+  var a=analyze(q);pool=pool||T;
+  if(!a.tk.length&&!a.pc.length)return a.raw?pool.filter(function(x){return x.s.indexOf(a.raw)>=0}):pool.slice();
+  var R=pool.map(function(x){return{x:x,r:rate(x,a)}});
+  var maxT=Math.max.apply(null,R.map(function(o){return o.r.th}));
+  var res;
+  if(maxT>0)res=R.filter(function(o){return o.r.th===maxT||(a.pc.length&&o.r.ph)});
+  else if(a.pc.length)res=R.filter(function(o){return o.r.ph});
+  else res=R.filter(function(o){return o.r.kh>0});
+  if(!res.length&&a.raw)res=R.filter(function(o){return o.x.s.indexOf(a.raw)>=0});
+  return res.sort(function(p,q){return (q.r.th*3+q.r.ph*2+q.r.kh)-(p.r.th*3+p.r.ph*2+p.r.kh)||p.x.o-q.x.o}).map(function(o){return o.x});
+ }
+ var cat='all',qv='';
+ var qi=document.getElementById('q'),sbox=document.getElementById('sbox');
+ /* Başlıq: «2-ci» kimi defisli sözlər sətir sonunda bölünmür; axtarılan sözlər vurğulanır */
+ function tt(t,tk){
+  tk=tk||[];var out='';
+  t.split(/(\s+)/).forEach(function(w){
+   if(/^\s+$/.test(w)){out+=w.replace(/\u00a0/g,'&nbsp;');return}
+   var nw=norm(w).replace(/[^a-z0-9]/g,''),h=esc(w);
+   if(nw.length>=3&&tk.some(function(k){return pre(nw,k)}))h='<mark>'+h+'</mark>';
+   if(w.indexOf('-')>0)h='<span class="nw">'+h+'</span>';
+   out+=h;
+  });
+  return out;
+ }
+ function hl(x,tk){x.strong.innerHTML=tt(x.t.t,tk)}
+ function apply(){
+  var tk=analyze(qv).tk,shown=0,per={};
+  var hit=qv.trim()?search(qv):T;
+  T.forEach(function(x){
+   var ok=(cat==='all'||x.c.indexOf(cat)>=0)&&hit.indexOf(x)>=0;
+   x.el.style.display=ok?'':'none';hl(x,ok?tk:[]);
+   if(ok){shown++;per[x.p]=(per[x.p]||0)+1;x.num.textContent=per[x.p]}
+  });
+  PRIM.forEach(function(id){var n=per[id]||0;G[id].el.style.display=n?'':'none';G[id].cnt.textContent=n+' sınaq'});
+  document.getElementById('empty').style.display=shown?'none':'block';
+  var info=document.getElementById('info'),lab=cat==='all'?'Bütün sınaqlar':CMAP[cat].n;
+  info.innerHTML='<b>'+esc(lab)+'</b>'+(qv.trim()?' · «'+esc(qv.trim())+'»':'')+' <span class="pill">'+shown+'</span>';
+  document.getElementById('reset').hidden=(cat==='all'&&!qv.trim());
+  document.querySelectorAll('.cat').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.c===cat?'true':'false')});
+  document.getElementById('latest-sec').style.display=(cat==='all'&&!qv.trim())?'':'none';
+  sbox.classList.toggle('has',!!qv);
+ }
+ function setCat(c,scroll){cat=c;apply();if(scroll)scrollToEl(document.getElementById('main'))}
+ var st;
+ qi.addEventListener('input',function(){qv=qi.value;clearTimeout(st);st=setTimeout(apply,80)});
+ qi.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();qi.blur();scrollToEl(document.getElementById('main'))}});
+ sbox.querySelector('.clear').addEventListener('click',function(e){e.preventDefault();qi.value='';qv='';apply();qi.focus()});
+ document.getElementById('reset').addEventListener('click',function(){qi.value='';qv='';setCat('all')});
+ var bar=document.getElementById('bar');
+ if('IntersectionObserver' in window){var sen=document.createElement('div');bar.parentNode.insertBefore(sen,bar);new IntersectionObserver(function(e){bar.classList.toggle('stuck',!e[0].isIntersecting)}).observe(sen)}
+ apply();
+
+ function openTest(slug){
+  var x=T.filter(function(o){return o.t.slug===slug})[0];if(!x)return;
+  if(x.el.style.display==='none'){qi.value='';qv='';cat='all';apply()}
+  toggle(x,true,true);setTimeout(function(){scrollToEl(x.el)},30);
+ }
  var h=decodeURIComponent(location.hash.slice(1));
- if(h){var o=items.filter(function(x){return x.t.slug===h})[0];if(o){toggle(o.el,o.t,true);setTimeout(function(){o.el.scrollIntoView({block:'start'})},50)}}
+ if(h){var o=T.filter(function(x){return x.t.slug===h})[0];if(o){toggle(o,true,true);setTimeout(function(){o.el.scrollIntoView({block:'start'})},60)}}
+
+ /* ===== Fırlanan qlobus ===== */
+ (function(){
+  var cv=document.getElementById('globe');if(!cv||!cv.getContext)return;
+  var ctx=cv.getContext('2d');
+  var M={"step": 2.5, "lat0": 83.75, "lon0": -178.75, "nlat": 68, "nlon": 144},B64='AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//gAAAAAAAAAAAAAf///+gGH//4AAAAAAAAAAAAAAAAAKZIA//4AAAAAAADgAAAAAAAAACAAP/wAAAAAAB/oAAAAAAAAMCPAH/oAAAAAG///9/AAA///wBIQD/gAAf4A+///////4//+/3ACH4BAB/z/////////Af///8AMDgCAD3/////////+A///38BgBgAAPnf///////74AEA//8B2AAAAPj///////wCAAAAf//h+AAACFP///////gOAAAAP/37/gAANH//////v/wMAAAAH////AAADf////////wAAAAAB//f8YAAD/////////wAAAAAD//v8AAAB//Xn/////gAAAAAD///wAAAB6+Dv/////EAAAAAD///gAAAPhu7z////8AAAAAAB///AAAAPAJ/3///+IIAAAAAB///AAAAA8AP/////EwAAAAAAf/8AAAAH8AP/////CAAAAAAAX/4AAAAP/u//////gAAAAAAAP8EAAAAf///v////gAAAAAAAD4EAAAA///3x////AAAAAAAAB4AAAAA///3+H//+gAAAAAAAA4hAAAB///7/D+fgAAAAAAAAA9gQAAB///7+B8PAAAAAAAAAAHgAAAB///94BwHggAAAAAAAAA4AAAB////gAwHwAAAAAAAAAAA4AAA///+QAwFgAAAAAAAAAAF/AAAf///wAAEAAAAAAAAAAAB/gAAPv//wAACCAAAAAAAAAAB/8AAAD//gAAGGAAAAAAAAAAD/8AAAD//AAACOAAAAAAAAAAD//AAAD/+AAADOBAAAAAAAAAD//4AAD/8AAABAg8AAAAAAAAD//8AAB/8AAAAgAeAAAAAAAAD//8AAB/8AAAAAAIAAAAAAAAB//4AAB/8AAAAAAAAAAAAAAAA//wAAB/8QAAAADAAAAAAAAAAf/wAAB/8wAAAAPsAAAAAAAAAP/wAAB/wwAAAAf+AAAAAAAAAP/wAAB/xgAAAD//AAAAAAAAAP/AAAA/xgAAAH//gAAAAAAAAP8AAAA/gAAAAD//gAAAAAAAAf8AAAAfgAAAAD//gAAAAAAAAf4AAAAfAAAAAD//gAAAAAAAAf4AAAAcAAAAADA/AAAAAAAAAfgAAAAAAAAAAAAPAAAAAAAAAfAAAAAAAAAAAAAAACAAAAAAAcAAAAAAAAAAAAACAAAAAAAAAcAAAAAAAAAAAAAAAIAAAAAAA4AAAAAAAAAAAAAAAQAAAAAAAYAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAAAAAAAEACLMKAAAAAAAAAAHAAAAAAD/+f////wAAAAAAAA/AAAP////7//////gAAAFAf//AAD////////////AAA//////wAf///////////+A///////YDH//////////////AD/////4A/////////////+OAP/////////////////////4';
+  var raw=atob(B64),P=[];
+  for(var i=0;i<M.nlat;i++)for(var j=0;j<M.nlon;j++){var k=i*M.nlon+j;if((raw.charCodeAt(k>>3)>>(7-(k&7)))&1){var la=(M.lat0-i*M.step)*Math.PI/180,lo=(M.lon0+j*M.step)*Math.PI/180;P.push([Math.sin(la),Math.cos(la),lo])}}
+  var BAKU=[Math.sin(40.4*Math.PI/180),Math.cos(40.4*Math.PI/180),49.9*Math.PI/180];
+  var W=0,dpr=1,rot=-0.2,tilt=22*Math.PI/180,st=Math.sin(tilt),ct=Math.cos(tilt),last=0,run=true,vis=true;
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function size(){var r=cv.getBoundingClientRect();dpr=Math.min(2,window.devicePixelRatio||1);W=r.width;cv.width=Math.round(r.width*dpr);cv.height=Math.round(r.height*dpr)}
+  function proj(p,R,cx,cy){var dl=p[2]-rot,cl=Math.cos(dl);var x=p[1]*Math.sin(dl),y=ct*p[0]-st*p[1]*cl,z=st*p[0]+ct*p[1]*cl;return[cx+R*x,cy-R*y,z]}
+  function draw(t){
+   ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,W);
+   var R=W*0.36,cx=W/2,cy=W/2;
+   var g=ctx.createRadialGradient(cx,cy,R*0.92,cx,cy,R*1.32);g.addColorStop(0,'rgba(80,140,255,.30)');g.addColorStop(1,'rgba(80,140,255,0)');
+   ctx.fillStyle=g;ctx.beginPath();ctx.arc(cx,cy,R*1.32,0,6.283);ctx.fill();
+   var s=ctx.createRadialGradient(cx-R*.35,cy-R*.4,R*.1,cx,cy,R);s.addColorStop(0,'#1c3f8e');s.addColorStop(1,'#0a1838');
+   ctx.fillStyle=s;ctx.beginPath();ctx.arc(cx,cy,R,0,6.283);ctx.fill();
+   ctx.strokeStyle='rgba(169,200,255,.12)';ctx.lineWidth=1;
+   for(var la=-60;la<=60;la+=30){var a=la*Math.PI/180,sl=Math.sin(a),cl=Math.cos(a);ctx.beginPath();var on=false;for(var lo=0;lo<=360;lo+=6){var q=proj([sl,cl,lo*Math.PI/180],R,cx,cy);if(q[2]>0){on?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1]);on=true}else on=false}ctx.stroke()}
+   for(var mo=0;mo<360;mo+=30){ctx.beginPath();var on2=false;for(var l2=-90;l2<=90;l2+=6){var a2=l2*Math.PI/180;var q2=proj([Math.sin(a2),Math.cos(a2),mo*Math.PI/180],R,cx,cy);if(q2[2]>0){on2?ctx.lineTo(q2[0],q2[1]):ctx.moveTo(q2[0],q2[1]);on2=true}else on2=false}ctx.stroke()}
+   var r0=Math.max(1,R/150);
+   for(var n=0;n<P.length;n++){var q3=proj(P[n],R,cx,cy);if(q3[2]>0.02){ctx.fillStyle='rgba(169,200,255,'+(0.25+0.75*q3[2]).toFixed(2)+')';ctx.fillRect(q3[0]-r0,q3[1]-r0,r0*2,r0*2)}}
+   var b=proj(BAKU,R,cx,cy);
+   if(b[2]>0){var ph=(t/1600)%1;ctx.strokeStyle='rgba(255,210,63,'+(1-ph).toFixed(2)+')';ctx.lineWidth=2;ctx.beginPath();ctx.arc(b[0],b[1],3+ph*16,0,6.283);ctx.stroke();ctx.fillStyle='#ffd23f';ctx.beginPath();ctx.arc(b[0],b[1],3.6,0,6.283);ctx.fill()}
+   var ang=t/2600;ctx.save();ctx.translate(cx,cy);ctx.rotate(-0.42);
+   ctx.strokeStyle='rgba(169,200,255,.22)';ctx.setLineDash([3,6]);ctx.beginPath();ctx.ellipse(0,0,R*1.22,R*0.38,0,0,6.283);ctx.stroke();ctx.setLineDash([]);
+   var sx=Math.cos(ang)*R*1.22,sy=Math.sin(ang)*R*0.38;
+   if(!(Math.sin(ang)<0&&Math.abs(sx)<R*0.9)){ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(sx,sy,3.2,0,6.283);ctx.fill();ctx.fillStyle='rgba(255,255,255,.18)';ctx.beginPath();ctx.arc(sx,sy,8,0,6.283);ctx.fill()}
+   ctx.restore();
+  }
+  function loop(ts){if(!run)return;var dt=last?Math.min(64,ts-last):16;last=ts;rot+=dt*0.00012;draw(ts);requestAnimationFrame(loop)}
+  size();
+  if(reduce){draw(0)}else{requestAnimationFrame(loop)}
+  addEventListener('resize',function(){size();if(reduce)draw(0)});
+  if('IntersectionObserver' in window&&!reduce){new IntersectionObserver(function(e){vis=e[0].isIntersecting;var nr=vis&&!document.hidden;if(nr&&!run){run=true;last=0;requestAnimationFrame(loop)}run=nr}).observe(cv)}
+  document.addEventListener('visibilitychange',function(){if(reduce)return;var nr=vis&&!document.hidden;if(nr&&!run){run=true;last=0;requestAnimationFrame(loop)}run=nr});
+ })();
+
+ /* ===== Köməkçi bot ===== */
+ var fab=document.getElementById('fab'),bot=document.getElementById('bot'),msgs=document.getElementById('msgs'),chips=document.getElementById('chips'),bf=document.getElementById('bf'),bi=document.getElementById('bi');
+ var started=false,mobile=function(){return matchMedia('(max-width:640px)').matches};
+ function openBot(){bot.hidden=false;fab.classList.add('hide');if(!started){started=true;say(greet())}setTimeout(function(){if(!mobile())bi.focus()},60)}
+ function closeBot(){bot.hidden=true;fab.classList.remove('hide');fab.focus()}
+ fab.addEventListener('click',openBot);
+ document.getElementById('bx').addEventListener('click',closeBot);
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!bot.hidden)closeBot()});
+ document.getElementById('askbot').addEventListener('click',function(){openBot();if(qv.trim())ask(qv.trim())});
+ var DEF=['Hansı sınaqlar var?','Ən yeni sınaq','İqlim','Litosfer','Kartoqrafiya','Videoizahlar','PDF necə yüklənir?','Nəticəni necə görürəm?','WhatsApp kanalı'];
+ function setChips(list){chips.innerHTML='';(list||DEF).forEach(function(c){var b=document.createElement('button');b.type='button';b.textContent=c;b.addEventListener('click',function(){ask(c)});chips.appendChild(b)})}
+ setChips();
+ function add(cls,html){var d=document.createElement('div');d.className='m '+cls;d.innerHTML=html;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;return d}
+ function say(r){
+  var ty=document.createElement('div');ty.className='typing';ty.innerHTML='<i></i><i></i><i></i>';msgs.appendChild(ty);msgs.scrollTop=msgs.scrollHeight;
+  setTimeout(function(){ty.remove();var d=add('b',r.h);bindCards(d);if(r.c)setChips(r.c);msgs.scrollTop=Math.max(0,d.offsetTop-msgs.offsetTop-10)},420+Math.random()*300);
+ }
+ function ask(text){add('u',esc(text));say(reply(text))}
+ bf.addEventListener('submit',function(e){e.preventDefault();var v=bi.value.trim();if(!v)return;bi.value='';ask(v)});
+ function bindCards(d){d.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){var s=b.getAttribute('data-open');if(mobile())closeBot();openTest(s)})});d.querySelectorAll('[data-q]').forEach(function(b){b.addEventListener('click',function(){qi.value=b.getAttribute('data-q');qv=qi.value;cat='all';apply();if(mobile())closeBot();scrollToEl(document.getElementById('main'))})});d.querySelectorAll('[data-cat]').forEach(function(b){b.addEventListener('click',function(){qi.value='';qv='';if(mobile())closeBot();setCat(b.getAttribute('data-cat'),true)})})}
+ function card(x){var t=x.t;return '<div class="tc"><b>'+tt(t.t)+'</b><small>'+t.n+' sual · '+esc(t.d)+' · '+(t.v?'videoizah var':'videoizah hazırlanır')+'</small><div class="acts"><a href="'+esc(t.u)+'" target="_blank" rel="noopener">Sınağa başla</a><button type="button" data-open="'+esc(t.slug)+'">'+(t.v?'Videoizah':'Səhifədə aç')+'</button></div></div>'}
+ function cards(list,max,q){max=max||4;var h=list.slice(0,max).map(card).join('');if(list.length>max)h+='<p style="margin-top:8px">Daha '+(list.length-max)+' sınaq var.</p>'+(q?'<div class="row"><button type="button" data-q="'+esc(q)+'">Hamısını siyahıda göstər</button></div>':'');return h}
+ function links(){return '<div class="row"><a class="wa" href="'+WA+'" target="_blank" rel="noopener">WhatsApp kanalı</a><a href="'+YT+'" target="_blank" rel="noopener">YouTube</a><a href="'+IG+'" target="_blank" rel="noopener">Instagram</a></div>'}
+ function catBtn(id){return '<div class="row"><button type="button" data-cat="'+id+'">«'+esc(CMAP[id].n)+'» bölməsini aç</button></div>'}
+ function greet(){return{h:'<p>Salam! 👋 Mən Əli müəllimin sınaq köməkçisiyəm.</p><p>Mövzunun adını yazın — uyğun sınağı və videoizahı tapım. Məsələn: <b>iqlim</b>, <b>vulkan</b>, <b>saat qurşaqları</b>. Ya da aşağıdan seçin.</p>'}}
+ function find(text){var a=analyze(text);if(!a.tk.length&&!a.pc.length)return[];return search(text)}
+ function catOf(text){var a=analyze(text),tk=a.tk,hit=a.pc[0]||null;CATS.forEach(function(c){if(!hit&&tk.some(function(w){return c.kw.some(function(k){return pre(k.replace(/\s+/g,''),w)})||pre(norm(c.n).replace(/\s+/g,''),w)}))hit=c.id});return hit}
+ function has(s,re){return re.test(s)}
+ function reply(text){
+  var s=' '+norm(text)+' ';
+  var found=find(text),c=catOf(text);
+  var I={
+   hi:has(s,/\b(salam|slm|salamlar|hello|hi|sabahiniz|axsaminiz|necesen|necesiz)\b/),
+   thx:has(s,/(sag ol|sagol|tesekkur|cox sag|minnetdar|eyvallah|super|ela|cox gozel)/),
+   pdf:has(s,/(pdf|yukle|endir|cap et|capa|kagiz)/),
+   res:has(s,/(netice|bal |cavab|acar|duz cavab|dogru cavab|sehv|yoxlay)/),
+   pen:has(s,/(qelem|cizmek|cizim|qeyd ed|isare)/),
+   lat:has(s,/(en yeni|yeni sinaq|son sinaq|teze|sonuncu|bu hefte|yenisi)/),
+   list:has(s,/(hansi sinaq|hansi testler|nece sinaq|nece test|siyahi|butun sinaq|hamisi|ne var)/),
+   vid:has(s,/(video|izah|youtube|baxmaq|baxim)/),
+   con:has(s,/(whatsapp|vatsap|kanal|instagram|insta|elaqe|nomre|telefon|muellim|kurs|hazirliq|qiymet|odenis|ders|qeydiyyat|yazilmaq|yazilim)/),
+   dim:has(s,/(\bdim\b|qebul|imtahan|format|ii qrup|2 ci qrup|2ci qrup)/),
+   bad:has(s,/(acilmir|islemir|problem|xeta|alinmir|gorunmur|donur|yuklenmir)/),
+   q:has(s,/(nedir|ne demek|niye|ne ucun|neye gore|nece yaranir|nece emele|harada|\?)/),
+   how:has(s,/(nece isle|nece basla|nece istifade|ne edim|nece edim|komek)/)
+  };
+  if(I.thx&&!found.length)return{h:'<p>Dəyməz! Uğurlar 💪 Başqa sualınız olsa, yazın.</p>'};
+  if(I.bad)return{h:'<p>Sınaq açılmırsa, səhifəni yeniləyin və ya başqa brauzerdə açın (Chrome, Safari). Telefonda internetin stabil olduğuna baxın.</p><p>Problem qalırsa, Instagram-da yazın:</p>'+links()};
+  if(I.pdf)return{h:'<p>PDF sınağın öz səhifəsindədir: <b>«Sınağa başla»</b> düyməsinə basın, açılan səhifədə <b>«PDF-i yüklə»</b> düyməsi var. PDF-in son səhifəsində cavab açarı verilib.</p>'+(found.length?cards(found,3):'')};
+  if(I.res)return{h:'<p>Sınağı bitirəndə nəticəniz həmin an ekranda görünür. Cavab açarı həm də sınağın PDF-inin son səhifəsindədir.</p><p>Sualların izahı üçün videoizaha baxın — hər sınağın sətrində var.</p>'+(found.length?cards(found,3):'')};
+  if(I.pen)return{h:'<p>Sınaq səhifəsində qələm rejimi var: xəritə və sxemlərin üzərində qeyd edə, işarə qoya bilərsiniz.</p>'};
+  if(I.lat){var L=T.slice().sort(function(a,b){return b.date-a.date||b.o-a.o});return{h:'<p>Ən son paylaşılan sınaqlar:</p>'+cards(L,3)}}
+  if(I.vid){
+   if(found.length){var fv=found.filter(function(x){return x.t.v});return{h:fv.length?'<p>Videoizahı olan uyğun sınaqlar:</p>'+cards(fv,4,text.replace(/video\S*|izah\S*/gi,'').trim()):'<p>Bu mövzunun videoizahı hələ hazırlanır. Sınağın özü:</p>'+cards(found,3)}}
+   return{h:'<p>Hər sınağın videoizahı onun öz sətrindədir: mövzuya basın, video sağda açılacaq. Hazırda '+nv+' sınağın videoizahı var.</p><p>Videosu hazır olmayanlarda «Videoizah hazırlanır» yazılıb — izah kanalda paylaşılan kimi bura əlavə olunur.</p>'+links(),c:['Ən yeni sınaq','İqlim','Litosfer','Kartoqrafiya','Atmosfer']}
+  }
+  if(found.length){
+   var a=analyze(text),byTitle=found.some(function(x){return rate(x,a).th>0});
+   var head=I.q?'<p>Bu sualın izahı mövzunun videoizahlarındadır. Uyğun sınaqlar:</p>':(c&&!byTitle?'<p>«'+esc(CMAP[c].n)+'» bölməsindən sınaqlar:</p>':'<p>Bu mövzu üzrə tapdıqlarım:</p>');
+   return{h:head+cards(found,4,text)+(c&&found.length<=4?catBtn(c):'')};
+  }
+  if(c){var lc=T.filter(function(x){return x.c.indexOf(c)>=0});return{h:(I.q?'<p>Bu sualın izahı mövzunun videoizahlarındadır.</p>':'')+'<p>«'+esc(CMAP[c].n)+'» bölməsində '+lc.length+' sınaq var:</p>'+cards(lc,4)+catBtn(c)}}
+  if(I.list){var parts=CATS.map(function(c){return esc(c.n)+' ('+T.filter(function(x){return x.c.indexOf(c.id)>=0}).length+')'}).join(', ');return{h:'<p>Saytda '+T.length+' sınaq var. Bölmələr: '+parts+'.</p><p>Hansı bölməni açım?</p>',c:['Kartoqrafiya','Kainat','Litosfer','Atmosfer','Azərbaycan','Qarışıq sınaqlar']}}
+  if(I.con)return{h:'<p>Yeni sınaqlar, cavablar və elanlar WhatsApp kanalında paylaşılır. Suallarınızı Instagram-da yaza bilərsiniz.</p>'+links()};
+  if(I.dim)return{h:'<p>Sınaqlar DİM-in qəbul imtahanı formatındadır: uyğunluq, Eyler–Venn, doğru sıralar, xəritə, sxem və məsələ tipli suallar. Hər sınaqdan sonra videoizaha baxmaq tövsiyə olunur.</p>'};
+  if(I.how)return{h:'<p>Belə işləyin:</p><p>1) Yuxarıda bölməni seçin və ya mövzunu axtarın.<br>2) Mövzuya basın → <b>«Sınağa başla»</b>.<br>3) Sınağı bitirin — nəticə həmin an görünür.<br>4) Sonra eyni sətirdə videoizaha baxın.</p>'};
+  if(I.hi)return greet();
+  return{h:'<p>Bunu dəqiq başa düşmədim 🙂 Mövzunun adını yazın — məsələn, <b>rütubət</b>, <b>vulkan</b>, <b>miqyas</b>, <b>Azərbaycanın iqlimi</b> — ya da aşağıdakılardan seçin.</p>'};
+ }
 })();
 </script>
 </body>
